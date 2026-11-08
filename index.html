@@ -50,21 +50,8 @@
         </ul>
       </nav>
 
-      <!-- Right: CV icon + CTA button + hamburger -->
+      <!-- Right: Get in touch + hamburger (CV button removed) -->
       <div class="hdr-right">
-        <!-- Download / CV icon -->
-        <a href="#" class="hdr-icon-btn" aria-label="Download CV" title="Download CV">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none"
-               stroke="currentColor" stroke-width="2"
-               stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
-            <polyline points="14 2 14 8 20 8"/>
-            <line x1="16" y1="13" x2="8" y2="13"/>
-            <line x1="16" y1="17" x2="8" y2="17"/>
-            <polyline points="10 9 9 9 8 9"/>
-          </svg>
-        </a>
-
         <!-- Get in touch CTA -->
         <a href="#contact" class="btn btn-nav-cta">Get in touch</a>
 
@@ -111,8 +98,8 @@
           Entrepreneurial Leader &nbsp;·&nbsp; Consultant &nbsp;·&nbsp; Community Organizer
         </p>
         <div class="c-hero__btns">
-          <a href="#work"    class="btn btn-solid">See my work</a>
-          <a href="#contact" class="btn btn-ghost">Get in touch</a>
+          <a href="#about" class="btn btn-solid">About me</a>
+          <a href="#work"  class="btn btn-ghost">See my work</a>
         </div>
       </div>
 
@@ -125,9 +112,92 @@
     </section>
 
     <!-- =====================================================
+         HOME CARDS — section navigation panel (shown on #hero)
+    ===================================================== -->
+    <section id="home-cards" class="home-cards-section" aria-label="Explore sections">
+      <div class="container">
+        <p class="home-cards-intro">Explore my story</p>
+        <div class="home-cards-grid">
+
+          <a href="#about" class="home-card" aria-label="Go to About section">
+            <span class="home-card__icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+            </span>
+            <h3 class="home-card__title">About</h3>
+            <p class="home-card__summary">Educator, youth leader, and Mastercard Foundation Scholar at ALU.</p>
+            <span class="home-card__cta">View more →</span>
+          </a>
+
+          <a href="#work" class="home-card" aria-label="Go to Work section">
+            <span class="home-card__icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/></svg>
+            </span>
+            <h3 class="home-card__title">Work</h3>
+            <p class="home-card__summary">Projects across consulting, student leadership, and youth programs.</p>
+            <span class="home-card__cta">View more →</span>
+          </a>
+
+          <a href="#journey" class="home-card" aria-label="Go to Journey section">
+            <span class="home-card__icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h18M3 6h18M3 18h18"/></svg>
+            </span>
+            <h3 class="home-card__title">Journey</h3>
+            <p class="home-card__summary">From mobile money kiosks to ALU — small windows, big questions.</p>
+            <span class="home-card__cta">View more →</span>
+          </a>
+
+          <a href="#skills" class="home-card" aria-label="Go to Skills section">
+            <span class="home-card__icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+            </span>
+            <h3 class="home-card__title">Skills</h3>
+            <p class="home-card__summary">Leadership, research, communication, facilitation and operations.</p>
+            <span class="home-card__cta">View more →</span>
+          </a>
+
+          <a href="#education" class="home-card" aria-label="Go to Education section">
+            <span class="home-card__icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+            </span>
+            <h3 class="home-card__title">Education</h3>
+            <p class="home-card__summary">BSc in Entrepreneurial Leadership at African Leadership University.</p>
+            <span class="home-card__cta">View more →</span>
+          </a>
+
+          <a href="#certifications" class="home-card" aria-label="Go to Certifications & Awards section">
+            <span class="home-card__icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11"/></svg>
+            </span>
+            <h3 class="home-card__title">Certifications &amp; Awards</h3>
+            <p class="home-card__summary">12 credentials from global institutions, plus the Sector Challenge 2026 award.</p>
+            <span class="home-card__cta">View more →</span>
+          </a>
+
+          <a href="#contact" class="home-card home-card--accent" aria-label="Go to Contact section">
+            <span class="home-card__icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </span>
+            <h3 class="home-card__title">Contact</h3>
+            <p class="home-card__summary">Let's collaborate on consulting, programs, or student partnerships.</p>
+            <span class="home-card__cta">Get in touch →</span>
+          </a>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
          1b. ABOUT ME — replaces hero-detail, two columns with portrait
     ===================================================== -->
     <section class="hero-detail" id="about">
+      <!-- Section banner -->
+      <div class="section-banner">
+        <div class="container">
+          <nav class="section-breadcrumb" aria-label="Section navigation">
+            <a href="#hero" class="section-back">← Home</a>
+          </nav>
+        </div>
+      </div>
       <div class="container hero-grid">
 
         <!-- Left: About me content -->
@@ -182,7 +252,7 @@
               </svg>
               <span>Instagram</span>
             </a>
-            <a href="https://web.facebook.com/" class="social-link" aria-label="Facebook profile" target="_blank" rel="noopener noreferrer">
+            <a href="https://www.facebook.com/share/19mvgE4nr9/?mibextid=wwXIfr" class="social-link" aria-label="Facebook profile" target="_blank" rel="noopener noreferrer">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                 <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
               </svg>
@@ -219,6 +289,12 @@
             <p class="banner-caption-text">Public speaking &mdash; leading and inspiring audiences</p>
           </div>
         </div>
+      </div>
+
+      <!-- Section footer nav -->
+      <div class="section-footer-nav container">
+        <a href="#hero" class="sfn-btn sfn-back">← Home</a>
+        <a href="#work" class="sfn-btn sfn-next">Work →</a>
       </div>
     </section>
 
@@ -277,6 +353,13 @@
          5. SELECTED WORK — four projects, alternating photo
     ===================================================== -->
     <section id="work" class="section bg-paper">
+      <div class="section-banner section-banner--light">
+        <div class="container">
+          <nav class="section-breadcrumb" aria-label="Section navigation">
+            <a href="#hero" class="section-back">← Home</a>
+          </nav>
+        </div>
+      </div>
       <div class="container">
         <h2 class="section-heading">Selected work</h2>
         <p class="section-intro-line">Projects and roles where I led teams, researched problems and helped young people grow.</p>
@@ -389,12 +472,23 @@
         </article>
 
       </div>
+      <div class="section-footer-nav container">
+        <a href="#about" class="sfn-btn sfn-back">← About</a>
+        <a href="#journey" class="sfn-btn sfn-next">Journey →</a>
+      </div>
     </section>
 
     <!-- =====================================================
          6. MY JOURNEY — two columns: prose + timeline
     ===================================================== -->
     <section id="journey" class="section bg-surface">
+      <div class="section-banner section-banner--surface">
+        <div class="container">
+          <nav class="section-breadcrumb" aria-label="Section navigation">
+            <a href="#hero" class="section-back">← Home</a>
+          </nav>
+        </div>
+      </div>
       <div class="container journey-grid">
 
         <!-- Left: narrative paragraphs -->
@@ -452,6 +546,10 @@
         </div>
 
       </div>
+      <div class="section-footer-nav container">
+        <a href="#work" class="sfn-btn sfn-back">← Work</a>
+        <a href="#skills" class="sfn-btn sfn-next">Skills →</a>
+      </div>
     </section>
 
     <!-- =====================================================
@@ -495,6 +593,13 @@
          8. SKILLS — five groups in a grid
     ===================================================== -->
     <section id="skills" class="section bg-surface">
+      <div class="section-banner section-banner--surface">
+        <div class="container">
+          <nav class="section-breadcrumb" aria-label="Section navigation">
+            <a href="#hero" class="section-back">← Home</a>
+          </nav>
+        </div>
+      </div>
       <div class="container">
         <h2 class="section-heading">Skills</h2>
         <p class="section-intro-line">What I bring to a team.</p>
@@ -528,12 +633,23 @@
 
         </dl>
       </div>
+      <div class="section-footer-nav container">
+        <a href="#journey" class="sfn-btn sfn-back">← Journey</a>
+        <a href="#education" class="sfn-btn sfn-next">Education →</a>
+      </div>
     </section>
 
     <!-- =====================================================
          9. EDUCATION — two entries with institution logos
     ===================================================== -->
     <section id="education" class="section bg-paper">
+      <div class="section-banner section-banner--light">
+        <div class="container">
+          <nav class="section-breadcrumb" aria-label="Section navigation">
+            <a href="#hero" class="section-back">← Home</a>
+          </nav>
+        </div>
+      </div>
       <div class="container">
         <div class="edu-section-header">
           <span class="edu-header-icon" aria-hidden="true">
@@ -583,12 +699,23 @@
 
         </div>
       </div>
+      <div class="section-footer-nav container">
+        <a href="#skills" class="sfn-btn sfn-back">← Skills</a>
+        <a href="#certifications" class="sfn-btn sfn-next">Certifications →</a>
+      </div>
     </section>
 
     <!-- =====================================================
          10. LICENSES & CERTIFICATIONS
     ===================================================== -->
     <section id="certifications" class="section bg-surface">
+      <div class="section-banner section-banner--surface">
+        <div class="container">
+          <nav class="section-breadcrumb" aria-label="Section navigation">
+            <a href="#hero" class="section-back">← Home</a>
+          </nav>
+        </div>
+      </div>
       <div class="container">
 
         <div class="cert-section-header">
@@ -869,6 +996,10 @@
         </div><!-- /.awards-grid -->
 
       </div>
+      <div class="section-footer-nav container">
+        <a href="#education" class="sfn-btn sfn-back">← Education</a>
+        <a href="#contact" class="sfn-btn sfn-next">Contact →</a>
+      </div>
     </section>
 
     <!-- =====================================================
@@ -884,6 +1015,10 @@
            target="_blank" rel="noopener noreferrer"
            class="btn btn-contact">Connect on LinkedIn</a>
 
+      </div>
+      <div class="section-footer-nav container section-footer-nav--accent">
+        <a href="#certifications" class="sfn-btn sfn-back sfn-back--light">← Certifications</a>
+        <a href="#hero" class="sfn-btn sfn-next sfn-next--light">Back to Top ↑</a>
       </div>
     </section>
 
@@ -988,7 +1123,7 @@
 
             <li>
               <!-- Facebook -->
-              <a href="https://web.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+              <a href="https://www.facebook.com/share/19mvgE4nr9/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
                 <span class="fsoc-icon">
                   <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
                 </span>
