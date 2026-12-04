@@ -4,13 +4,16 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Experience — Goch Thiong Garang Akot</title>
-  <meta name="description" content="Professional experience of Goch Thiong Garang Akot — consulting, teaching, programme coordination, student leadership and volunteering." />
+  <meta name="description" content="The teaching, youth leadership, consulting and university roles that shaped Goch Thiong Garang Akot." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,600&family=Inter:wght@400;500;600;700&family=Homemade+Apple&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/css/main.css" />
+  <link rel="stylesheet" href="/css/about.css" />
+  <link rel="stylesheet" href="/css/pages.css" />
+  <link rel="stylesheet" href="/css/experience.css" />
 </head>
-<body>
+<body class="about-page">
 
   <div class="topbar" aria-hidden="true"><div class="container topbar-inner">
     <a href="https://www.linkedin.com/in/goch-thiong/" target="_blank" rel="noopener noreferrer" class="topbar-link" aria-label="LinkedIn"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg> LinkedIn</a>
@@ -27,11 +30,17 @@
         <ul class="nav-list" id="nav-list">
           <li><a href="/"              class="nav-link">Home</a></li>
           <li><a href="/about/"         class="nav-link">About</a></li>
-          <li><a href="/experience/"    class="nav-link">Experience</a></li>
+          <li class="nav-dd">
+            <button type="button" class="nav-link nav-dd-btn" aria-expanded="false" aria-controls="nav-dd-exp">Experience<svg class="nav-dd-caret" width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 3.5 5 6.5 8 3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+            <ul class="nav-dd-menu" id="nav-dd-exp">
+              <li><a href="/experience/"   class="nav-dd-link">Experience</a></li>
+              <li><a href="/achievements/" class="nav-dd-link">Achievements &amp; Certifications</a></li>
+              <li><a href="/cv/"           class="nav-dd-link">CV</a></li>
+            </ul>
+          </li>
           <li><a href="/impact/"        class="nav-link">Impact</a></li>
           <li><a href="/projects/"      class="nav-link">Projects</a></li>
-          <li><a href="/achievements/"  class="nav-link">Achievements</a></li>
-          <li><a href="/contact/"       class="nav-link">Contact</a></li>
+          <li><a href="/contact/"       class="nav-link">Let’s Talk</a></li>
         </ul>
       </nav>
       <div class="hdr-right">
@@ -45,334 +54,140 @@
 
   <main>
 
-    <div class="page-hero-banner">
-      <div class="container">
-        <span class="section-label">Experience</span>
-        <h1>Professional &amp; Leadership Experience</h1>
-        <p>My work sits where education, leadership and enterprise meet. Each role below taught me something about how people learn, how organisations work, and how ideas become results. I describe not only what I did, but what each experience changed in the way I think.</p>
-      </div>
+    <!-- Picture slots stay hidden until the file exists in /images/ -->
+    <div class="xr container">
+      <section class="xr-hero">
+        <div>
+          <p class="pg-label">Experience</p>
+          <h1>The Work That Shaped Me</h1>
+        <p>My working life began in 2022, teaching computer skills to people who had never used one. Since then I have taught in primary classrooms, supported youth programs across Africa, led a student association, worked on a consulting project for a South African business, and assisted facilitators at the African Leadership University.</p>
+        <p>The roles look different on paper, but they share one interest: understanding what helps people learn, take part and grow, and then creating the conditions for it. The chapters below begin with my most recent work.</p>
+        </div>
+        <figure class="xr-print xr-me" hidden><img src="/images/exp-hero.jpg" alt="Goch speaking into a microphone at a lectern" onload="this.parentNode.hidden=false" /><figcaption>Sharing what I have learned so far</figcaption></figure>
+      </section>
+
+      <section>
+        <nav class="xr-contents" aria-labelledby="contents">
+          <h2 class="xr-label" id="contents">Contents</h2>
+          <ul>
+            <li><a href="#chapter-iv"><span class="xr-cn">Chapter IV</span> <span class="xr-ct">Teaching at University</span> <span class="xr-dots" aria-hidden="true"></span> <span>2026</span></a></li>
+            <li><a href="#chapter-iii"><span class="xr-cn">Chapter III</span> <span class="xr-ct">Programs and Consulting</span> <span class="xr-dots" aria-hidden="true"></span> <span>2026</span></a></li>
+            <li><a href="#chapter-ii"><span class="xr-cn">Chapter II</span> <span class="xr-ct">Youth Leadership</span> <span class="xr-dots" aria-hidden="true"></span> <span>2025 to present</span></a></li>
+            <li><a href="#chapter-i"><span class="xr-cn">Chapter I</span> <span class="xr-ct">The Classroom</span> <span class="xr-dots" aria-hidden="true"></span> <span>2022 to 2024</span></a></li>
+          </ul>
+        </nav>
+      </section>
+
+      <section class="xr-chapter" id="chapter-iv">
+        <div class="xr-top"><p class="xr-caps">Chapter IV</p><h2>Teaching at University</h2><p class="xr-intro">Returning to the classroom, this time on the other side of a university course.</p></div>
+        <article class="xr-card" id="alu-ta">
+          <div class="xr-pics xr-banner"><figure class="xr-print" hidden><img src="/images/exp-ta.jpg" alt="Goch standing at a table of students working in groups in a university classroom" style="object-position: 50% 70%" onload="this.parentNode.hidden=false" /><figcaption>Fig. 1 Leading a group discussion at ALU, 2026.</figcaption></figure></div>
+          <div class="xr-title"><h3>Teaching Assistant</h3><p class="xr-date">African Leadership University<br />Sep 2026 to Nov 2026 &nbsp;|&nbsp; Kigali, Hybrid</p></div>
+          <div class="xr-body">
+            <p class="xr-story">I supported facilitators in two modules, Complex Problem Solving and Systems Thinking and Gap Analysis<sup><a href="#alu-ta-note-1" aria-label="Note 1">1</a></sup>. I led class discussions and group activities, and guided students through their coursework when they were stuck on a problem.</p>
+            <ol class="xr-notes" aria-label="Notes"><li id="alu-ta-note-1"><sup>1</sup> Two core modules in the Entrepreneurial Leadership degree.</li></ol>
+            <div class="xr-reflect"><h4>Reflection</h4><p>Explaining systems thinking to other students made me understand it more deeply myself. I also learned to ask a good question instead of giving the answer, which is harder than it sounds.</p></div>
+            <div class="xr-areas"><h4>Areas of work</h4><p>Facilitation, Systems thinking, Mentoring</p></div>
+          </div>
+        </article>
+      </section>
+
+      <section class="xr-chapter" id="chapter-iii">
+        <div class="xr-top"><p class="xr-caps">Chapter III</p><h2>Programs and Consulting</h2><p class="xr-intro">Two internships that took me from youth programs into client work.</p></div>
+        <article class="xr-card" id="diive">
+          <div class="xr-title"><h3>Consultant Intern, Client Manager</h3><p class="xr-date">diiVe<br />Jun 2026 to Aug 2026 &nbsp;|&nbsp; Remote</p></div>
+          <div class="xr-pics xr-strip"><figure class="xr-print" hidden><img src="/images/diive-1.jpg" alt="Goch, wearing headphones, on a video call with four members of the diiVe project team" style="height: auto; aspect-ratio: 1700 / 869" onload="this.parentNode.hidden=false" /><figcaption>On a video call with the diiVe team, June 2026.</figcaption></figure><figure class="xr-print" hidden><img src="/images/diive-2.jpg" alt="Work from the diiVe consulting project" onload="this.parentNode.hidden=false" /></figure></div>
+          <div class="xr-body">
+            <p class="xr-story">I served as Client Manager for a South African sneaker repair business whose growth was slowed by long repair times. Working with my team, I ran stakeholder interviews, mapped what the business offered its customers, and helped design a regional hub and spoke model<sup><a href="#diive-note-1" aria-label="Note 1">1</a></sup> to shorten turnaround times and grow repair revenue. I also prepared the slide decks and research documents we presented to the client<sup><a href="#diive-note-2" aria-label="Note 2">2</a></sup>.</p>
+            <ol class="xr-notes" aria-label="Notes"><li id="diive-note-1"><sup>1</sup> A model where regional hubs handle repairs for smaller collection points.</li><li id="diive-note-2"><sup>2</sup> Deliverables included presentation decks, research documents and stakeholder testing sheets.</li></ol>
+            <div class="xr-reflect"><h4>Reflection</h4><p>Working with a real client showed me how much a recommendation depends on listening first. The interviews shaped our final model more than any framework did.</p></div>
+            <div class="xr-areas"><h4>Areas of work</h4><p>Consulting, Stakeholder interviews, Strategy, Presentations</p></div>
+          </div>
+        </article>
+        <article class="xr-card" id="junior-achievement">
+          <div class="xr-title"><h3>Program Intern</h3><p class="xr-date">Junior Achievement Africa<br />Feb 2026 to Apr 2026 &nbsp;|&nbsp; Kigali</p></div>
+          <div class="xr-pics xr-strip"><figure class="xr-print" hidden><img src="/images/ja-1.jpg" alt="Goch leaning over a desk to help students working on a tablet" style="object-position: 50% 36%" onload="this.parentNode.hidden=false" /><figcaption>Fig. 2 A SET4LYF session in Kigali, 2026.</figcaption></figure><figure class="xr-print" hidden><img src="/images/ja-2.jpg" alt="A Junior Achievement Africa session" onload="this.parentNode.hidden=false" /></figure><figure class="xr-print" hidden><img src="/images/ja-3.jpg" alt="Participants at a Junior Achievement Africa session" onload="this.parentNode.hidden=false" /></figure></div>
+          <div class="xr-body">
+            <p class="xr-story">I supported SET4LYF, a program that introduces young people to entrepreneurship. I ran sessions on ideation and prototyping<sup><a href="#junior-achievement-note-1" aria-label="Note 1">1</a></sup>, and behind the scenes I handled data collection and logistics for the program.</p>
+            <ol class="xr-notes" aria-label="Notes"><li id="junior-achievement-note-1"><sup>1</sup> Sessions took participants from first ideas to simple working prototypes.</li></ol>
+            <div class="xr-reflect"><h4>Reflection</h4><p>Most of the young people I met already had ideas. What helped them most was a simple way to test those ideas before deciding whether to continue.</p></div>
+            <div class="xr-areas"><h4>Areas of work</h4><p>Youth entrepreneurship, Facilitation, Data collection, Operations</p></div>
+          </div>
+        </article>
+      </section>
+
+      <section class="xr-chapter" id="chapter-ii">
+        <div class="xr-top"><p class="xr-caps">Chapter II</p><h2>Youth Leadership</h2><p class="xr-intro">Learning to organise people who choose to be there.</p></div>
+        <article class="xr-card" id="sssalu">
+          <div class="xr-pics xr-pair"><figure class="xr-print" hidden><img src="/images/sssalu-1.jpg" alt="Members of the South Sudanese Students’ Association gathered for a group photo in a lecture room" style="object-position: 50% 93%" onload="this.parentNode.hidden=false" /><figcaption>Fig. 3 An association gathering at ALU, 2026.</figcaption></figure><figure class="xr-print" hidden><img src="/images/sssalu-2.jpg" alt="A South Sudanese Students’ Association event" onload="this.parentNode.hidden=false" /></figure></div>
+          <div class="xr-title"><h3>President</h3><p class="xr-date">South Sudanese Students’ Association at ALU<br />Apr 2026 to Present &nbsp;|&nbsp; Kigali</p></div>
+          <div class="xr-body">
+            <p class="xr-story">I lead the community of South Sudanese students at the African Leadership University. When I took office, attendance at our biweekly sessions was low<sup><a href="#sssalu-note-1" aria-label="Note 1">1</a></sup>. Rather than sending more reminders, I worked with the team to redesign the sessions around activities members actually wanted, and attendance began to recover. We now run cultural, academic and professional programs for our members<sup><a href="#sssalu-note-2" aria-label="Note 2">2</a></sup>.</p>
+            <ol class="xr-notes" aria-label="Notes"><li id="sssalu-note-1"><sup>1</sup> Biweekly sessions are the association’s main meeting point.</li><li id="sssalu-note-2"><sup>2</sup> Programs include cultural celebrations, academic support and career development.</li></ol>
+            <div class="xr-reflect"><h4>Reflection</h4><p>I learned that people respond to invitations they find meaningful. Changing what happened in our sessions did more for attendance than anything we said about them.</p></div>
+            <div class="xr-areas"><h4>Areas of work</h4><p>Team leadership, Community building, Event design</p></div>
+          </div>
+        </article>
+        <article class="xr-card" id="yalda">
+          <div class="xr-pics xr-pair"><figure class="xr-print" hidden><img src="/images/yalda-1.jpg" alt="A YALDA outreach program" onload="this.parentNode.hidden=false" /></figure><figure class="xr-print" hidden><img src="/images/yalda-2.jpg" alt="Goch at work with YALDA" onload="this.parentNode.hidden=false" /></figure></div>
+          <div class="xr-title"><h3>Administrative Assistant</h3><p class="xr-date">YALDA, Youth Alliance for Leadership and Development in Africa<br />Mar 2025 to Feb 2026 &nbsp;|&nbsp; Remote</p></div>
+          <div class="xr-body">
+            <p class="xr-story">I helped design and run eight outreach programs<sup><a href="#yalda-note-1" aria-label="Note 1">1</a></sup> for young people across Africa. By improving how we planned and promoted each session, turnout rose by 15 percent per session<sup><a href="#yalda-note-2" aria-label="Note 2">2</a></sup>. I also supported the organisation’s social media, where our audience grew steadily<sup><a href="#yalda-note-3" aria-label="Note 3">3</a></sup>.</p>
+            <ol class="xr-notes" aria-label="Notes"><li id="yalda-note-1"><sup>1</sup> 8 outreach programs.</li><li id="yalda-note-2"><sup>2</sup> 15% higher turnout per session.</li><li id="yalda-note-3"><sup>3</sup> About 60% follower growth and 30% engagement growth.</li></ol>
+            <div class="xr-reflect"><h4>Reflection</h4><p>Working remotely with a team spread across countries taught me to plan carefully and write clearly. I saw how much turnout depended on how well we explained each program.</p></div>
+            <div class="xr-areas"><h4>Areas of work</h4><p>Program design, Digital communication, Remote collaboration</p></div>
+          </div>
+        </article>
+      </section>
+
+      <section class="xr-chapter" id="chapter-i">
+        <div class="xr-top"><p class="xr-caps">Chapter I</p><h2>The Classroom</h2><p class="xr-intro">Where my working life began.</p></div>
+        <article class="xr-card" id="teacher">
+          <div class="xr-pics xr-banner"><figure class="xr-print" hidden><img src="/images/exp-teaching.jpg" alt="Goch teaching a class" onload="this.parentNode.hidden=false" /><figcaption>Fig. 4 Mathematics lesson, 2024.</figcaption></figure></div>
+          <div class="xr-title"><h3>Science and Mathematics Teacher</h3><p class="xr-date">Mar 2023 to Dec 2024</p></div>
+          <div class="xr-body">
+            <p class="xr-story">For almost two years I taught Science and Mathematics to Grade 7 and 8 learners. Discipline was a real challenge when I started, so I gave as much attention to classroom culture as to lessons, setting clear expectations and getting to know each student. Misconduct cases fell sharply<sup><a href="#teacher-note-1" aria-label="Note 1">1</a></sup>. I also coached a group of young mathematicians for competition<sup><a href="#teacher-note-2" aria-label="Note 2">2</a></sup>.</p>
+            <ol class="xr-notes" aria-label="Notes"><li id="teacher-note-1"><sup>1</sup> More than 70% fewer misconduct cases.</li><li id="teacher-note-2"><sup>2</sup> 25 students reached the district final rounds.</li></ol>
+            <div class="xr-reflect"><h4>Reflection</h4><p>Teaching showed me how closely behaviour and learning are linked. Students worked harder once they felt someone took them seriously.</p></div>
+            <div class="xr-areas"><h4>Areas of work</h4><p>Classroom leadership, Coaching, Curriculum delivery</p></div>
+          </div>
+        </article>
+        <article class="xr-card" id="computer-tutor">
+          <div class="xr-title"><h3>Computer Tutor</h3><p class="xr-date">May 2022 to Dec 2022</p></div>
+          <div class="xr-body">
+            <p class="xr-story">My first teaching role was helping young people and adults take their first steps with computers<sup><a href="#computer-tutor-note-1" aria-label="Note 1">1</a></sup>. Many had never used a keyboard. I taught Microsoft Office, the internet, email and the basics of operating systems.</p>
+            <ol class="xr-notes" aria-label="Notes"><li id="computer-tutor-note-1"><sup>1</sup> Learners ranged from school leavers to working adults.</li></ol>
+            <div class="xr-reflect"><h4>Reflection</h4><p>Many of my learners were nervous before they were curious. I learned to slow down, celebrate small progress, and let people make mistakes without feeling embarrassed.</p></div>
+            <div class="xr-areas"><h4>Areas of work</h4><p>Digital literacy, Facilitation</p></div>
+          </div>
+        </article>
+      </section>
+
+      <section class="xr-after">
+        <h2 class="xr-caps">Afterword</h2>
+        <p class="xr-lead">Each of these roles is still with me in the way I work today. The Impact page brings the results together in one place, and I am always glad to talk about any of this work in more detail.</p>
+        <p class="xr-links"><a class="xr-link" href="/impact/">View my impact</a> <a class="xr-link" href="/contact/">Get in touch</a></p>
+      </section>
     </div>
 
-    <section class="section bg-white" aria-label="Professional experience">
-      <div class="container">
-
-        <span class="group-heading">Group 1: Professional Experience</span>
-
-        <h2 class="sub-heading">Consulting</h2>
-
-        <article id="diive" class="exp-card">
-          <div class="exp-card__head">
-            <div>
-              <h3 class="exp-card__role">Consultant Intern</h3>
-              <p class="exp-card__org">diiVe · Remote</p>
-            </div>
-            <span class="exp-card__dates">Jun – Aug 2026</span>
-          </div>
-          <div class="exp-card__body">
-            <div class="exp-card__part">
-              <span class="exp-card__part-label">Context</span>
-              <p>diiVe places emerging African talent on real consulting projects for businesses across the continent. I served as Client Manager on a project for The Sneaker Shack, a South African sneaker repair business that wanted to grow without losing the speed and quality its customers valued.</p>
-            </div>
-            <div class="exp-card__part">
-              <span class="exp-card__part-label">What I did</span>
-              <p>I managed the relationship between our team and the client, ran stakeholder interviews, and built value maps to understand what customers truly paid for. Together with my team I developed a Regional Hybrid Hub and Spoke Model designed to cut turnaround times and grow repair revenue. Our deliverables included strategy decks, research documents, stakeholder testing sheets, presentation scripts and a client-facing blog post.</p>
-            </div>
-            <div class="exp-card__part">
-              <span class="exp-card__part-label">What I learned</span>
-              <p>Consulting taught me the discipline of moving from evidence to recommendation. An interview is only useful once it has been turned into an insight, and an insight is only useful once a client can act on it. Managing a client across borders also taught me that trust is built through clear communication and reliable follow-up, not through polished slides alone. I left with a stronger respect for structured problem solving and for the people who have to live with the strategy after the consultants leave.</p>
-            </div>
-            <div class="exp-card__tags">
-              <span class="tag">Client management</span>
-              <span class="tag">Stakeholder interviews</span>
-              <span class="tag">Value mapping</span>
-              <span class="tag">Business strategy</span>
-            </div>
-          </div>
-        </article>
-
-        <h2 class="sub-heading">Internships</h2>
-
-        <article id="junior-achievement" class="exp-card">
-          <div class="exp-card__head">
-            <div>
-              <h3 class="exp-card__role">Program Intern</h3>
-              <p class="exp-card__org">Junior Achievement Rwanda · Norrsken House, Kigali</p>
-            </div>
-            <span class="exp-card__dates">3 Feb – 3 Apr 2026</span>
-          </div>
-          <div class="exp-card__body">
-            <div class="exp-card__part">
-              <span class="exp-card__part-label">Context</span>
-              <p>Junior Achievement prepares young people for work and entrepreneurship. In Rwanda, its SET4LYF programme brings entrepreneurship and life skills into schools through teacher training, student ideathons and partnerships with companies. I joined the programmes team, working under the Programme Manager.</p>
-            </div>
-            <div class="exp-card__part">
-              <span class="exp-card__part-label">What I did</span>
-              <p>I supported the coordination and delivery of programme activities from start to finish. I organised logistics for teacher trainings, student ideathons, company programme visits and partner events, and managed the procurement of materials for SET4LYF sessions. I collected quantitative and qualitative data to assess programme outcomes and helped prepare reports. I also taught ideation and prototyping to students, engaged with partners and stakeholders, and handled the administrative and operational work that keeps a programme running.</p>
-            </div>
-            <div class="exp-card__part">
-              <span class="exp-card__part-label">What I learned</span>
-              <p>This internship showed me that programmes succeed or fail in the details. A well-designed curriculum means little if the materials arrive late or the venue is not ready. I also learned that what an organisation chooses to measure shapes what it is able to improve; collecting outcome data taught me to ask not only "did the event happen?" but "did anything change for the young people in the room?" Standing in front of students during ideation sessions reminded me why this work matters: young people hold ideas worth building, and they need structure and belief to start.</p>
-            </div>
-            <div class="exp-card__tags">
-              <span class="tag">Programme coordination</span>
-              <span class="tag">Monitoring and evaluation</span>
-              <span class="tag">Event logistics</span>
-              <span class="tag">Procurement</span>
-              <span class="tag">Facilitation</span>
-            </div>
-          </div>
-        </article>
-
-        <h2 class="sub-heading">Teaching Assistant and teaching roles</h2>
-
-        <article id="alu-ta" class="exp-card">
-          <div class="exp-card__head">
-            <div>
-              <h3 class="exp-card__role">Teaching Assistant</h3>
-              <p class="exp-card__org">African Leadership University · Kigali (hybrid)</p>
-            </div>
-            <span class="exp-card__dates">Sep 2026 – present</span>
-          </div>
-          <div class="exp-card__body">
-            <div class="exp-card__part">
-              <span class="exp-card__part-label">Context</span>
-              <p>I serve as a Teaching Assistant with the Bachelor of Entrepreneurial Leadership (BEL) team for two modules: Complex Problem Solving, and Systems Thinking and Gap Analysis.</p>
-            </div>
-            <div class="exp-card__part">
-              <span class="exp-card__part-label">What I did</span>
-              <p>I support facilitators in planning and running sessions, lead class discussions and group activities, and guide students through coursework and assessments. I also contribute to the BEL team's wider planning, including proposals for masterclasses that bring African practitioners in policy and business strategy into the classroom.</p>
-            </div>
-            <div class="exp-card__part">
-              <span class="exp-card__part-label">What I learned</span>
-              <p>Moving from student to facilitator on the same campus changed how I see learning. Teaching a framework forces you to understand it deeply enough to explain it in several ways, and to notice where students get stuck. Systems thinking in particular has become a lens I now use beyond the classroom: to see the hidden structures behind recurring problems, and to look for the leverage points where a small change can shift a whole system.</p>
-            </div>
-            <div class="exp-card__tags">
-              <span class="tag">Facilitation</span>
-              <span class="tag">Systems thinking</span>
-              <span class="tag">Problem solving</span>
-              <span class="tag">Curriculum support</span>
-            </div>
-          </div>
-        </article>
-
-        <article id="amazing-grace" class="exp-card">
-          <div class="exp-card__head">
-            <div>
-              <h3 class="exp-card__role">Teacher of Science and Mathematics</h3>
-              <p class="exp-card__org">Amazing Grace Primary School</p>
-            </div>
-            <span class="exp-card__dates">Mar 2023 – Dec 2024</span>
-          </div>
-          <div class="exp-card__body">
-            <div class="exp-card__part">
-              <span class="exp-card__part-label">Context</span>
-              <p>I taught Science and Mathematics to Grades 7 and 8, in classrooms where resources were limited and discipline was a daily challenge.</p>
-            </div>
-            <div class="exp-card__part">
-              <span class="exp-card__part-label">What I did</span>
-              <p>I built a classroom culture based on clear expectations, respect and recognition. Over my time there, student misconduct cases fell by more than 70%. I also coached 25 young mathematicians who reached the district final rounds of competition.</p>
-            </div>
-            <div class="exp-card__part">
-              <span class="exp-card__part-label">What I learned</span>
-              <p>Teaching taught me that classroom management is first about relationships. Students behave differently when they feel seen and believed in. I also saw learning poverty up close: bright children held back not by ability but by the lack of engaging, hands-on learning. That experience stayed with me and later shaped my work on Mwalimu AI.</p>
-            </div>
-            <div class="exp-card__tags">
-              <span class="tag">Teaching</span>
-              <span class="tag">Classroom leadership</span>
-              <span class="tag">Mentoring</span>
-              <span class="tag">STEM education</span>
-            </div>
-          </div>
-        </article>
-
-        <article id="mabil" class="exp-card">
-          <div class="exp-card__head">
-            <div>
-              <h3 class="exp-card__role">Computer Tutor</h3>
-              <p class="exp-card__org">Mabil Internet Cyber Center</p>
-            </div>
-            <span class="exp-card__dates">May – Dec 2022</span>
-          </div>
-          <div class="exp-card__body">
-            <div class="exp-card__part">
-              <span class="exp-card__part-label">Context</span>
-              <p>For many people in my community, the cyber centre was their first contact with a computer.</p>
-            </div>
-            <div class="exp-card__part">
-              <span class="exp-card__part-label">What I did</span>
-              <p>I taught Microsoft Office, internet use, email and basic operating systems to learners of different ages and backgrounds.</p>
-            </div>
-            <div class="exp-card__part">
-              <span class="exp-card__part-label">What I learned</span>
-              <p>This was my first experience as a teacher, and it taught me patience. Explaining something simple to a complete beginner requires you to remember what it felt like not to know. I also came to see digital skills as a door: once people can use a computer with confidence, a wider world of work and learning opens to them.</p>
-            </div>
-            <div class="exp-card__tags">
-              <span class="tag">Digital literacy</span>
-              <span class="tag">Teaching</span>
-              <span class="tag">Communication</span>
-            </div>
-          </div>
-        </article>
-
-        <h2 class="sub-heading">Business and marketing roles</h2>
-
-        <article id="yalda" class="exp-card">
-          <div class="exp-card__head">
-            <div>
-              <h3 class="exp-card__role">Publicity and Communications Volunteer · Administration Assistant</h3>
-              <p class="exp-card__org">YALDA · Remote (headquarters: Gaborone, Botswana)</p>
-            </div>
-            <span class="exp-card__dates">Mar 2025 – Feb 2026</span>
-          </div>
-          <div class="exp-card__body">
-            <div class="exp-card__part">
-              <span class="exp-card__part-label">Context</span>
-              <p>The Youth Alliance for Leadership and Development in Africa (YALDA) is a pan-African youth organisation. I worked in its Publicity and Communications Department, reporting to the Head of Social Media and Research, under a performance agreement with clear weekly targets.</p>
-            </div>
-            <div class="exp-card__part">
-              <span class="exp-card__part-label">What I did</span>
-              <p>My role combined administration, research and digital communication. On the administrative side, I compiled social media reports, maintained databases, managed Excel reports for several departments, reviewed and analysed surveys, and prepared documents, presentations and spreadsheets. On the communications side, I researched and prepared content every week in line with YALDA's posting calendar and social media strategy, engaged audiences across Facebook, X (Twitter), LinkedIn and WhatsApp, and researched opportunities and topics in African economic development and diaspora collaboration. I also helped develop 8 outreach programmes. Session turnout rose by about 15% per session, our social media following grew by about 60%, and engagement grew by about 30%.</p>
-            </div>
-            <div class="exp-card__part">
-              <span class="exp-card__part-label">What I learned</span>
-              <p>YALDA taught me that communication is strategy, not decoration. Every post was a decision about who we wanted to reach and what we wanted them to do. Working against weekly targets with minimal supervision built my self-discipline, and analysing survey data taught me to let the audience shape the message. Collaborating remotely with a team spread across African countries also showed me how much can be achieved through clear writing and dependable follow-through.</p>
-            </div>
-            <div class="exp-card__tags">
-              <span class="tag">Social media strategy</span>
-              <span class="tag">Research</span>
-              <span class="tag">Data and reporting</span>
-              <span class="tag">Excel</span>
-              <span class="tag">Outreach</span>
-            </div>
-          </div>
-        </article>
-
-        <hr class="section-divider" />
-        <span class="group-heading">Group 2: Leadership Experience</span>
-
-        <article id="sssalu" class="exp-card">
-          <div class="exp-card__head">
-            <div>
-              <h3 class="exp-card__role">President</h3>
-              <p class="exp-card__org">South Sudanese Students' Association at ALU (SSSALU) · Kigali</p>
-            </div>
-            <span class="exp-card__dates">Apr 2026 – present</span>
-          </div>
-          <div class="exp-card__body">
-            <div class="exp-card__part">
-              <span class="exp-card__part-label">Context</span>
-              <p>SSSALU was founded in 2023 by South Sudanese students at ALU. It began as informal gatherings and grew into a structured organisation that runs cultural celebrations, academic support, community outreach and professional development.</p>
-            </div>
-            <div class="exp-card__part">
-              <span class="exp-card__part-label">What I did</span>
-              <p>As president, I lead the executive team, represent members to the university and partners, and shape the association's programme. When I took office, attendance at our biweekly sessions was low. Instead of asking members to show up out of duty, I redesigned the sessions around activities that members found valuable and enjoyable, and participation grew again.</p>
-            </div>
-            <div class="exp-card__part">
-              <span class="exp-card__part-label">What I learned</span>
-              <p>Leading peers taught me that an election gives you a title, but trust is earned in the room, week after week. I learned that participation is a design problem: people return when a gathering gives them something worth their time. This has changed how I think about institutions in South Sudan and beyond. An organisation is only as strong as the reasons its members have to keep coming back.</p>
-            </div>
-            <div class="exp-card__tags">
-              <span class="tag">Student leadership</span>
-              <span class="tag">Community building</span>
-              <span class="tag">Representation</span>
-              <span class="tag">Event design</span>
-            </div>
-          </div>
-        </article>
-
-        <article id="youth-leadership" class="exp-card">
-          <div class="exp-card__head">
-            <div>
-              <h3 class="exp-card__role">Youth and community leadership</h3>
-              <p class="exp-card__org">YALDA &amp; Junior Achievement Rwanda</p>
-            </div>
-            <span class="exp-card__dates">2025–2026</span>
-          </div>
-          <div class="exp-card__body">
-            <div class="exp-card__part">
-              <p>Through YALDA I helped design and deliver 8 youth outreach programmes, and through Junior Achievement Rwanda I helped bring entrepreneurship sessions to students. Across both, I learned that youth leadership is less about speaking for young people and more about creating spaces where they can speak, try and lead for themselves.</p>
-            </div>
-          </div>
-        </article>
-
-        <article id="penta-vision" class="exp-card">
-          <div class="exp-card__head">
-            <div>
-              <h3 class="exp-card__role">Member</h3>
-              <p class="exp-card__org">Penta Vision Think Tanks</p>
-            </div>
-            <span class="exp-card__dates">2026 – present</span>
-          </div>
-          <div class="exp-card__body">
-            <div class="exp-card__part">
-              <p>I take part in a community of young thinkers who discuss and develop ideas on leadership, policy and development. It has sharpened my ability to argue with evidence, to listen to opposing views, and to connect ideas to real challenges facing African communities.</p>
-            </div>
-          </div>
-        </article>
-
-        <hr class="section-divider" />
-        <span class="group-heading">Group 3: Community and Volunteer Experience</span>
-
-        <div style="display:grid; grid-template-columns:repeat(auto-fill, minmax(280px,1fr)); gap:1.25rem; margin-bottom:var(--s4);">
-          <div class="tc-card">
-            <div class="tc-card__head">
-              <span class="tc-card__icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg></span>
-              <h3 class="tc-card__title">Education initiatives</h3>
-            </div>
-            <div class="tc-card__body">
-              <p>Through Mwalimu AI, I worked with a team to design a tool that helps teachers in low-resource classrooms plan engaging, hands-on lessons (<a href="/projects/#mwalimu-ai">see Projects</a>). I have also volunteered my time to help students from refugee and displaced backgrounds prepare scholarship applications, because I know how much one opportunity can change a life.</p>
-            </div>
-          </div>
-          <div class="tc-card">
-            <div class="tc-card__head">
-              <span class="tc-card__icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></span>
-              <h3 class="tc-card__title">Youth development</h3>
-            </div>
-            <div class="tc-card__body">
-              <p>As a teacher I coached 25 young mathematicians to district finals, and at Junior Achievement Rwanda I supported SET4LYF ideathons and entrepreneurship sessions for students.</p>
-            </div>
-          </div>
-          <div class="tc-card">
-            <div class="tc-card__head">
-              <span class="tc-card__icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></span>
-              <h3 class="tc-card__title">Community outreach</h3>
-            </div>
-            <div class="tc-card__body">
-              <p>With YALDA I helped develop 8 outreach programmes and grew turnout by about 15% per session. With SSSALU I continue to build a community where South Sudanese students support one another.</p>
-            </div>
-          </div>
-        </div>
-
-        <hr class="section-divider" />
-        <span class="group-heading">Group 4: Impact and Results</span>
-        <div class="stat-grid" style="margin-bottom:var(--s3);">
-          <div class="stat-card"><span class="stat-card__num">25+</span><span class="stat-card__label">students coached to district finals</span></div>
-          <div class="stat-card"><span class="stat-card__num">8</span><span class="stat-card__label">community outreach programmes</span></div>
-          <div class="stat-card"><span class="stat-card__num">70%+</span><span class="stat-card__label">reduction in student misconduct</span></div>
-          <div class="stat-card"><span class="stat-card__num">60%</span><span class="stat-card__label">follower growth (YALDA)</span></div>
-          <div class="stat-card"><span class="stat-card__num">30%</span><span class="stat-card__label">engagement growth (YALDA)</span></div>
-          <div class="stat-card"><span class="stat-card__num">+15%</span><span class="stat-card__label">session turnout (YALDA)</span></div>
-        </div>
-        <p style="font-size:0.88rem; color:var(--text-muted);">See the full story behind each result on the <a href="/impact/">Impact page →</a></p>
-
-        <div class="sfn">
-          <a href="/about/">← About</a>
-          <a href="/impact/">Impact →</a>
-        </div>
-
+    <div class="container">
+      <div class="sfn">
+        <a href="/about/">← About</a>
+        <a href="/impact/">Impact →</a>
       </div>
-    </section>
+    </div>
 
   </main>
 
   <footer class="site-footer">
     <div class="footer-top"><div class="container footer-grid">
       <div class="footer-col footer-col-subscribe"><p class="footer-tagline">Entrepreneurial leadership student, consultant and community organizer — empowering communities across Africa and beyond.</p></div>
-      <div class="footer-col"><h3 class="footer-col-heading">Navigate</h3><ul class="footer-links"><li><a href="/">Home</a></li><li><a href="/about/">About</a></li><li><a href="/experience/">Experience</a></li><li><a href="/impact/">Impact</a></li><li><a href="/projects/">Projects</a></li><li><a href="/achievements/">Achievements</a></li><li><a href="/contact/">Contact</a></li></ul></div>
+      <div class="footer-col"><h3 class="footer-col-heading">Navigate</h3><ul class="footer-links"><li><a href="/">Home</a></li><li><a href="/about/">About</a></li><li><a href="/experience/">Experience</a></li><li><a href="/impact/">Impact</a></li><li><a href="/projects/">Projects</a></li><li><a href="/achievements/">Achievements &amp; Certifications</a></li><li><a href="/contact/">Contact</a></li></ul></div>
       <div class="footer-col"><h3 class="footer-col-heading">Connect</h3><ul class="footer-social"><li><a href="https://www.linkedin.com/in/goch-thiong/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li><li><a href="https://x.com/gochthiongul" target="_blank" rel="noopener noreferrer">X (Twitter)</a></li><li><a href="https://www.instagram.com/goc_genesis_/" target="_blank" rel="noopener noreferrer">Instagram</a></li><li><a href="https://www.facebook.com/share/19mvgE4nr9/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer">Facebook</a></li><li><a href="mailto:gochthiong5@gmail.com">Email</a></li></ul></div>
     </div></div>
     <div class="footer-bottom"><div class="container footer-bottom-inner"><p>&copy; 2026 Goch Thiong Garang Akot. Kigali, Rwanda.</p></div></div>
   </footer>
   <script src="/js/nav.js"></script>
+  <script src="/js/swing.js"></script>
 </body>
 </html>

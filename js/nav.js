@@ -23,25 +23,65 @@
   btn.addEventListener('click', function () {
     nav.classList.contains('open') ? closeMenu() : openMenu();
   });
-  nav.querySelectorAll('.nav-link').forEach(function (l) {
+  nav.querySelectorAll('a.nav-link, .nav-dd-link').forEach(function (l) {
     l.addEventListener('click', closeMenu);
   });
+
+  /* Experience dropdown: click to show Experience, Achievements & Certifications and CV */
+  var dds = nav.querySelectorAll('.nav-dd');
+  function closeDropdowns(except) {
+    dds.forEach(function (dd) {
+      if (dd === except) return;
+      dd.classList.remove('open');
+      var b = dd.querySelector('.nav-dd-btn');
+      if (b) b.setAttribute('aria-expanded', 'false');
+    });
+  }
+  dds.forEach(function (dd) {
+    var b = dd.querySelector('.nav-dd-btn');
+    if (!b) return;
+    b.addEventListener('click', function () {
+      var willOpen = !dd.classList.contains('open');
+      closeDropdowns(dd);
+      dd.classList.toggle('open', willOpen);
+      b.setAttribute('aria-expanded', willOpen ? 'true' : 'false');
+    });
+    dd.addEventListener('focusout', function (e) {
+      if (e.relatedTarget && !dd.contains(e.relatedTarget)) closeDropdowns();
+    });
+  });
+
   document.addEventListener('click', function (e) {
     var hdr = document.getElementById('site-header');
     if (hdr && !hdr.contains(e.target)) closeMenu();
+    if (!e.target.closest || !e.target.closest('.nav-dd')) closeDropdowns();
   });
   document.addEventListener('keydown', function (e) {
-    if (e.key === 'Escape') { closeMenu(); btn.focus(); }
+    if (e.key !== 'Escape') return;
+    var openDd = nav.querySelector('.nav-dd.open');
+    if (openDd) { closeDropdowns(); openDd.querySelector('.nav-dd-btn').focus(); return; }
+    closeMenu(); btn.focus();
   });
 
   /* Active nav link — match current page path */
   var path = window.location.pathname.replace(/\/$/, '') || '/';
-  document.querySelectorAll('.nav-link').forEach(function (link) {
+  document.querySelectorAll('a.nav-link').forEach(function (link) {
     var href = (link.getAttribute('href') || '').replace(/\/$/, '') || '/';
     /* Exact match, or path starts with href (for sub-pages) */
     if (path === href || (href !== '/' && path.startsWith(href))) {
       link.classList.add('active');
       link.setAttribute('aria-current', 'page');
+    }
+  });
+  /* Dropdown items: mark the page, and light up the Experience button */
+  document.querySelectorAll('.nav-dd-link').forEach(function (link) {
+    var href = (link.getAttribute('href') || '').replace(/\/$/, '');
+    if (href && (path === href || path.startsWith(href + '/'))) {
+      link.classList.add('active');
+      link.setAttribute('aria-current', 'page');
+      var dd = link.closest('.nav-dd');
+      var b = dd && dd.querySelector('.nav-dd-btn');
+      if (b) b.classList.add('active');
     }
   });
 
@@ -172,10 +212,10 @@
 }());
 
 /* ============================================================
-   QUOTE CARD FLIP ON SCROLL
+   QUOTE CARD — NAME SLIP SWING ON SCROLL
    Adds .pq-card--flipped once when the card enters the viewport.
-   The CSS @keyframes pqFlip plays once; pqSwing keeps running.
-   Respects prefers-reduced-motion — no flip if motion is off.
+   The CSS @keyframes pqSlip then swings the name slip once.
+   Respects prefers-reduced-motion — no swing if motion is off.
 ============================================================ */
 (function () {
   'use strict';

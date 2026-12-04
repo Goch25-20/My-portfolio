@@ -7,7 +7,7 @@
   <meta name="description" content="Portfolio of Goch Thiong Garang Akot — educator, youth development leader and Mastercard Foundation Scholar at African Leadership University, Kigali." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@700;800&family=Inter:wght@400;500;600;700&family=Fraunces:ital,opsz,wght@1,9..144,400;1,9..144,600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,600&family=Inter:wght@400;500;600;700&family=Homemade+Apple&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/main.css" />
 </head>
 <body>
@@ -39,11 +39,17 @@
         <ul class="nav-list" id="nav-list">
           <li><a href="/"              class="nav-link">Home</a></li>
           <li><a href="/about/"         class="nav-link">About</a></li>
-          <li><a href="/experience/"    class="nav-link">Experience</a></li>
+          <li class="nav-dd">
+            <button type="button" class="nav-link nav-dd-btn" aria-expanded="false" aria-controls="nav-dd-exp">Experience<svg class="nav-dd-caret" width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 3.5 5 6.5 8 3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+            <ul class="nav-dd-menu" id="nav-dd-exp">
+              <li><a href="/experience/"   class="nav-dd-link">Experience</a></li>
+              <li><a href="/achievements/" class="nav-dd-link">Achievements &amp; Certifications</a></li>
+              <li><a href="/cv/"           class="nav-dd-link">CV</a></li>
+            </ul>
+          </li>
           <li><a href="/impact/"        class="nav-link">Impact</a></li>
           <li><a href="/projects/"      class="nav-link">Projects</a></li>
-          <li><a href="/achievements/"  class="nav-link">Achievements</a></li>
-          <li><a href="/contact/"       class="nav-link">Contact</a></li>
+          <li><a href="/contact/"       class="nav-link">Let’s Talk</a></li>
         </ul>
       </nav>
       <div class="hdr-right">
@@ -81,7 +87,7 @@
       <div class="container">
         <div class="stats-band__grid">
           <div class="stats-band__item">
-            <span class="stats-band__num" data-count="25" data-suffix="+">25+</span>
+            <span class="stats-band__num" data-count="25" data-suffix="">25</span>
             <span class="stats-band__label">Students to district finals</span>
           </div>
           <div class="stats-band__item">
@@ -157,6 +163,133 @@
       </div>
     </section>
 
+    <!-- SKILLS & EXPERTISE -->
+    <section class="skills-section" aria-labelledby="sk-title">
+      <style>
+        /* Skills & Expertise. Everything here is scoped to .skills-section.
+           The ink and paper values are the site's own (from the inner pages);
+           they are set here because the Home page does not load that stylesheet. */
+        .skills-section {
+          --paper: #EEEEEE; --sheet: #FFFFFF; --ink: #071B2B; --ink-soft: #3D5566; --red: #13707E;
+          position: relative; isolation: isolate;
+          background: var(--paper);
+          padding: clamp(4rem, 8vw, 6.5rem) 0;
+          color: var(--ink);
+        }
+        .skills-section::before { content: ''; position: absolute; inset: 0; z-index: -1; pointer-events: none; opacity: .05; background: GRAIN; }
+        .skills-section .sk-head { text-align: center; margin-bottom: clamp(2.6rem, 5vw, 3.8rem); }
+        .skills-section .sk-heading { font: 700 clamp(2.4rem, 5.6vw, 4.2rem)/1.05 var(--serif); text-transform: uppercase; letter-spacing: .02em; color: var(--ink); margin: 0; }
+        .skills-section .sk-heading span { color: var(--red); }
+        .skills-section .sk-sub { margin: 1rem auto 0; max-width: 34rem; font-size: 1.05rem; line-height: 1.55; color: var(--ink-soft); }
+        .skills-section .sk-grid { --gap: clamp(1rem, 2.2vw, 1.6rem); display: flex; flex-wrap: wrap; justify-content: center; gap: var(--gap); margin: 0; padding: 0; list-style: none; }
+        .skills-section .sk-card {
+          flex: 0 0 calc((100% - 3 * var(--gap)) / 4);
+          display: flex; flex-direction: column; align-items: center; text-align: center;
+          padding: 2.4rem 1.5rem 2.1rem;
+          background: var(--sheet); border-radius: 2px;
+          box-shadow: 0 1px 2px rgba(7,27,43,.08), 0 6px 18px rgba(7,27,43,.06);
+          transition: transform .3s ease, box-shadow .3s ease;
+        }
+        .skills-section .sk-card:hover { transform: translateY(-6px); box-shadow: 0 2px 4px rgba(7,27,43,.08), 0 16px 32px rgba(7,27,43,.12); }
+        .skills-section .sk-title { margin: 1.3rem 0 .45rem; font: 600 1.15rem/1.35 var(--serif); color: var(--ink); text-wrap: balance; }
+        .skills-section .sk-label { margin: 0; font-size: .86rem; line-height: 1.4; color: var(--red); }
+
+        /* Icons: dark ink, with a thin light streak passing over them now and then,
+           and three tiny sparkles. The streak is the card's own colour, so it only
+           shows where it crosses the ink. */
+        .skills-section .sk-ico { position: relative; display: block; width: 46px; height: 46px; }
+        .skills-section .sk-glyph { position: relative; display: block; width: 100%; height: 100%; overflow: hidden; color: var(--ink); transition: color .3s ease; }
+        .skills-section .sk-glyph svg { width: 100%; height: 100%; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+        .skills-section .sk-glyph::after {
+          content: ''; position: absolute; top: -20%; bottom: -20%; left: 0; width: 34%;
+          background: linear-gradient(90deg, transparent, rgba(255,255,255,.85), transparent);
+          transform: translateX(-150%) skewX(-18deg);
+          animation: skShine 6s ease-in-out calc(var(--i) * .85s + 1s) infinite;
+        }
+        .skills-section .sk-spark { position: absolute; width: 5px; height: 5px; background: var(--ink-soft); clip-path: polygon(50% 0, 62% 38%, 100% 50%, 62% 62%, 50% 100%, 38% 62%, 0 50%, 38% 38%); opacity: 0; animation: skTwinkle 6s ease-in-out infinite; }
+        .skills-section .sk-spark--a { top: -6px; right: -9px; width: 7px; height: 7px; animation-delay: calc(var(--i) * .85s + 1.3s); }
+        .skills-section .sk-spark--b { bottom: 2px; right: -12px; animation-delay: calc(var(--i) * .85s + 1.7s); }
+        .skills-section .sk-spark--c { top: 4px; left: -11px; width: 4px; height: 4px; animation-delay: calc(var(--i) * .85s + 2.1s); }
+        @keyframes skShine { 0% { transform: translateX(-150%) skewX(-18deg); } 18%, 100% { transform: translateX(400%) skewX(-18deg); } }
+        @keyframes skTwinkle { 0%, 100% { opacity: 0; transform: scale(.3); } 6% { opacity: .85; transform: scale(1); } 14% { opacity: 0; transform: scale(.3); } }
+        @keyframes skShineOnce { from { transform: translateX(-150%) skewX(-18deg); } to { transform: translateX(400%) skewX(-18deg); } }
+        .skills-section .sk-card:hover .sk-glyph { color: var(--red); }
+        .skills-section .sk-card:hover .sk-glyph::after { animation: skShineOnce .7s ease-out 1; }
+
+        /* Entrance: only when the script runs, so the cards are visible without it */
+        .skills-section.sk-js .sk-card { opacity: 0; }
+        .skills-section.sk-js .sk-card.sk-in { opacity: 1; animation: skUp .7s cubic-bezier(.22, 1, .36, 1) calc(var(--i) * .09s) backwards; }
+        @keyframes skUp { from { opacity: 0; transform: translateY(22px); } to { opacity: 1; transform: none; } }
+
+        @media (max-width: 1024px) { .skills-section .sk-card { flex-basis: calc((100% - var(--gap)) / 2); } }
+        @media (max-width: 600px) { .skills-section .sk-card { flex-basis: 100%; } }
+        @media (prefers-reduced-motion: reduce) {
+          .skills-section .sk-glyph::after, .skills-section .sk-card:hover .sk-glyph::after { animation: none; display: none; }
+          .skills-section .sk-spark { animation: none; display: none; }
+          .skills-section .sk-card { transition: none; }
+          .skills-section .sk-card:hover { transform: none; }
+        }
+      </style>
+      <div class="container">
+        <header class="sk-head">
+          <h2 class="sk-heading" id="sk-title">Skills &amp; <span>Expertise</span></h2>
+          <p class="sk-sub">Turning ideas into learning, enterprise and community impact</p>
+        </header>
+        <ul class="sk-grid">
+          <li class="sk-card" style="--i:0">
+            <span class="sk-ico" aria-hidden="true"><span class="sk-glyph"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"/><path d="M22 10v6"/><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/></svg></span><i class="sk-spark sk-spark--a"></i><i class="sk-spark sk-spark--b"></i><i class="sk-spark sk-spark--c"></i></span>
+            <h3 class="sk-title">Teaching and Facilitation</h3>
+            <p class="sk-label">Classrooms and workshops</p>
+          </li>
+          <li class="sk-card" style="--i:1">
+            <span class="sk-ico" aria-hidden="true"><span class="sk-glyph"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></span><i class="sk-spark sk-spark--a"></i><i class="sk-spark sk-spark--b"></i><i class="sk-spark sk-spark--c"></i></span>
+            <h3 class="sk-title">Youth Leadership</h3>
+            <p class="sk-label">Community mobilisation</p>
+          </li>
+          <li class="sk-card" style="--i:2">
+            <span class="sk-ico" aria-hidden="true"><span class="sk-glyph"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.59 13.51 6.83 3.98"/><path d="m15.41 6.51-6.82 3.98"/></svg></span><i class="sk-spark sk-spark--a"></i><i class="sk-spark sk-spark--b"></i><i class="sk-spark sk-spark--c"></i></span>
+            <h3 class="sk-title">Systems Thinking</h3>
+            <p class="sk-label">Problem solving</p>
+          </li>
+          <li class="sk-card" style="--i:3">
+            <span class="sk-ico" aria-hidden="true"><span class="sk-glyph"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/><rect width="20" height="14" x="2" y="6" rx="2"/></svg></span><i class="sk-spark sk-spark--a"></i><i class="sk-spark sk-spark--b"></i><i class="sk-spark sk-spark--c"></i></span>
+            <h3 class="sk-title">Business Strategy and Consulting</h3>
+            <p class="sk-label">Client projects</p>
+          </li>
+          <li class="sk-card" style="--i:4">
+            <span class="sk-ico" aria-hidden="true"><span class="sk-glyph"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/><path d="M8 14v-2"/><path d="M11 14V8"/><path d="M14 14v-4"/></svg></span><i class="sk-spark sk-spark--a"></i><i class="sk-spark sk-spark--b"></i><i class="sk-spark sk-spark--c"></i></span>
+            <h3 class="sk-title">Research and Policy Analysis</h3>
+            <p class="sk-label">Policy briefs</p>
+          </li>
+          <li class="sk-card" style="--i:5">
+            <span class="sk-ico" aria-hidden="true"><span class="sk-glyph"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15.707 21.293a1 1 0 0 1-1.414 0l-1.586-1.586a1 1 0 0 1 0-1.414l5.586-5.586a1 1 0 0 1 1.414 0l1.586 1.586a1 1 0 0 1 0 1.414z"/><path d="m18 13-1.375-6.874a1 1 0 0 0-.746-.776L3.235 2.028a1 1 0 0 0-1.207 1.207L5.35 15.879a1 1 0 0 0 .776.746L13 18"/><path d="m2.3 2.3 7.286 7.286"/><circle cx="11" cy="11" r="2"/></svg></span><i class="sk-spark sk-spark--a"></i><i class="sk-spark sk-spark--b"></i><i class="sk-spark sk-spark--c"></i></span>
+            <h3 class="sk-title">Professional Writing</h3>
+            <p class="sk-label">Proposals and concept notes</p>
+          </li>
+          <li class="sk-card" style="--i:6">
+            <span class="sk-ico" aria-hidden="true"><span class="sk-glyph"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m3 11 18-5v12L3 14v-3z"/><path d="M11.6 16.8a3 3 0 1 1-5.8-1.6"/></svg></span><i class="sk-spark sk-spark--a"></i><i class="sk-spark sk-spark--b"></i><i class="sk-spark sk-spark--c"></i></span>
+            <h3 class="sk-title">Digital Communication</h3>
+            <p class="sk-label">Social media growth</p>
+          </li>
+        </ul>
+      </div>
+      <script>
+        /* Fade the skill cards up one by one, once, when the section comes into view. */
+        (function () {
+          var sec = document.querySelector('.skills-section');
+          if (!sec || !('IntersectionObserver' in window)) return;
+          if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+          sec.classList.add('sk-js');
+          var io = new IntersectionObserver(function (entries) {
+            if (!entries[0].isIntersecting) return;
+            io.disconnect();
+            sec.querySelectorAll('.sk-card').forEach(function (c) { c.classList.add('sk-in'); });
+          }, { threshold: 0.15 });
+          io.observe(sec.querySelector('.sk-grid'));
+        })();
+      </script>
+    </section>
+
     <!-- PHILOSOPHY QUOTE + HABITS -->
     <section class="philosophy-quote" aria-label="Personal philosophy">
       <div class="philosophy-quote__inner">
@@ -180,19 +313,15 @@
           <span class="pq-eyebrow-text">My Philosophy</span>
         </div>
 
-        <!-- Quote card — slanted, hangs from red pin, cloudy frame -->
+        <!-- Quote card — loose sheet with a clipped name slip -->
         <div class="pq-card">
-          <!-- Red wall pin -->
-          <div class="pq-pin" aria-hidden="true"></div>
-          <!-- Large decorative opening quote mark -->
-          <span class="pq-open-quote" aria-hidden="true">"</span>
-          <!-- Inner wrapper counter-rotates so text stays readable -->
-          <div class="pq-card__inner">
-            <blockquote class="pq-blockquote">
-              <p>"I'm not afraid to be different. I believe we shine brightest when we have the courage to remain uniquely ourselves."</p>
-              <cite class="pq-cite">Goch Thiong Garang Akot</cite>
-            </blockquote>
-          </div>
+          <span class="pq-curl" aria-hidden="true"></span>
+          <span class="pq-staple pq-staple--a" aria-hidden="true"></span>
+          <span class="pq-staple pq-staple--b" aria-hidden="true"></span>
+          <blockquote class="pq-blockquote">
+            <p><span class="pq-big">"I'm not afraid to be different.</span> <span class="pq-rest">I believe we shine brightest when we have the courage to remain uniquely ourselves."</span></p>
+            <cite class="pq-cite">Goch Thiong Garang Akot</cite>
+          </blockquote>
         </div>
 
         <!-- Habits grid -->
@@ -226,6 +355,51 @@
       </div>
     </section>
 
+    <!-- VIEW THE FULL CV -->
+    <section class="cv-cta" aria-labelledby="cv-cta-title">
+      <style>
+        /* View the full CV. Scoped to .cv-cta; uses the site's ink and paper tokens. */
+        .cv-cta { background: var(--paper); padding: clamp(3rem, 7vw, 5.5rem) 1.25rem; }
+        .cv-cta__card {
+          position: relative; max-width: 960px; margin: 0 auto;
+          padding: clamp(2.4rem, 6vw, 3.8rem) clamp(1.4rem, 5vw, 3rem);
+          text-align: center; color: var(--paper);
+          background-color: var(--ink);
+          background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .07 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+          border-radius: 4px;
+          box-shadow: 10px 10px 0 var(--red);
+        }
+        .cv-cta__title {
+          margin: 0; font: 700 clamp(2rem, 5vw, 3rem)/1.1 var(--serif);
+          letter-spacing: -.01em; color: var(--paper);
+        }
+        .cv-cta__title span { color: var(--red-light); font-style: italic; }
+        .cv-cta__text { max-width: 34rem; margin: 1rem auto 0; font-size: 1.02rem; line-height: 1.7; color: rgba(238,238,238,.82); }
+        .cv-cta__btn {
+          display: inline-flex; align-items: center; gap: .6rem; margin-top: 1.9rem;
+          padding: .95rem 1.7rem; border-radius: 4px;
+          font: 600 1rem/1.2 var(--sans); color: var(--ink); background: var(--sheet); text-decoration: none;
+          transition: transform .2s ease, box-shadow .2s ease;
+        }
+        .cv-cta__btn svg { width: 18px; height: 18px; flex: none; }
+        .cv-cta__btn:hover { opacity: 1; transform: translateY(-2px); box-shadow: 0 8px 18px rgba(0,0,0,.35); }
+        .cv-cta__btn:focus-visible { outline: 2px solid var(--red-light); outline-offset: 3px; }
+        .cv-cta__note { margin: 1rem 0 0; font-size: .82rem; color: rgba(238,238,238,.6); }
+        @media (max-width: 600px) { .cv-cta__card { box-shadow: 6px 6px 0 var(--red); } }
+        @media (prefers-reduced-motion: reduce) { .cv-cta__btn { transition: none; } .cv-cta__btn:hover { transform: none; } }
+      </style>
+      <div class="cv-cta__card">
+        <h2 class="cv-cta__title" id="cv-cta-title">View the Full <span>CV</span></h2>
+        <p class="cv-cta__text">Explore my complete professional CV, including all my experience, education, leadership and skills, on my dedicated CV page.</p>
+        <a class="cv-cta__btn" href="/cv/">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg>
+          Open My Full CV
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <p class="cv-cta__note">Ready to read on screen or print.</p>
+      </div>
+    </section>
+
   </main>
 
   <!-- FOOTER -->
@@ -250,7 +424,7 @@
             <li><a href="/experience/">Experience</a></li>
             <li><a href="/impact/">Impact</a></li>
             <li><a href="/projects/">Projects</a></li>
-            <li><a href="/achievements/">Achievements</a></li>
+            <li><a href="/achievements/">Achievements &amp; Certifications</a></li>
             <li><a href="/contact/">Contact</a></li>
           </ul>
         </div>

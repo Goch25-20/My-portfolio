@@ -1,0 +1,127 @@
+/* ============================================================
+   EXPERIENCE: plain text on paper, with instant prints for the photos.
+   Loaded only by experience/index.html, after main.css,
+   about.css (colours and fonts) and pages.css.
+============================================================ */
+.xr p { margin: 0; }
+.xr section { padding-bottom: clamp(3.5rem, 7vw, 6rem); }
+.xr h2:not(.xr-caps, .xr-label) { font: 400 clamp(1.8rem, 3.6vw, 2.7rem)/1.18 var(--serif); color: var(--ink); text-wrap: balance; }
+.xr h3 { font: 600 clamp(1.3rem, 2.2vw, 1.55rem)/1.3 var(--serif); color: var(--ink); text-wrap: balance; }
+.xr h4, .xr .xr-label { position: relative; font: 600 1.22rem/1.3 var(--serif); font-variant-caps: all-small-caps; letter-spacing: .07em; color: var(--ink); margin-bottom: .45rem; }
+
+/* Small caps labels and links */
+.xr-caps { font: 400 1.15rem/1.5 var(--serif); font-variant-caps: small-caps; letter-spacing: .06em; color: var(--red); }
+.xr-link { display: inline-flex; align-items: center; min-height: 44px; font: 600 1.08rem/1.4 var(--serif); text-decoration-thickness: 1px; text-underline-offset: 4px; }
+
+/* Hero */
+.xr-hero { display: flex; align-items: flex-start; gap: clamp(2rem, 6vw, 5rem); padding-top: clamp(3rem, 6vw, 5rem); }
+.xr-hero > div { flex: 1 1 0; min-width: 0; }
+.xr-hero h1 { font: 400 clamp(2.4rem, 5.4vw, 4rem)/1.08 var(--serif); color: var(--ink); margin: 1rem 0 1.5rem; }
+.xr-hero > div > p:not(.xr-caps) { font-size: 1.08rem; line-height: 1.75; max-width: 36em; }
+.xr-hero h1 ~ p + p { margin-top: 1.1rem; }
+.xr-hero figure { flex: 0 1 38%; margin: .5rem -1rem 1rem auto; }
+.xr-me img { aspect-ratio: 5 / 4.6; object-position: 50% 62%; }
+/* Contents */
+.xr-contents { max-width: 46rem; margin-inline: auto; }
+.about-page .xr-contents a { display: grid; grid-template-columns: 6.4rem auto minmax(1.5rem, 1fr) auto; align-items: baseline; gap: .7rem; min-height: 44px; padding-block: .45rem; color: var(--ink); text-decoration: none; }
+.about-page .xr-contents a:hover { color: var(--red); }
+.xr-contents a:hover .xr-ct { text-decoration: underline; text-underline-offset: 4px; }
+.xr-cn { font: 400 1.05rem/1.4 var(--serif); font-variant-caps: small-caps; letter-spacing: .04em; color: var(--red); }
+.xr-ct { font: 600 1.08rem/1.35 var(--serif); }
+.xr-dots { height: 3px; background: radial-gradient(circle at 1.5px 1.5px, #667D8D 1px, transparent 1.4px) 0 0 / 8px 3px repeat-x; }
+
+/* Section headings */
+.xr-top { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 1rem; margin-bottom: clamp(2rem, 4vw, 3rem); }
+.xr-intro { font: italic 400 1.15rem/1.5 var(--serif); color: var(--ink-soft); }
+.xr-chapter { scroll-margin-top: 80px; }
+
+/* Chapter headings: torn paper held by masking tape.
+   ::before is the rough torn fibre, ::after the smooth face on top. */
+.xr-chapter .xr-top { position: relative; isolation: isolate; width: fit-content; min-width: min(100%, 39rem); max-width: 100%; margin-inline: auto; padding: 3.6rem clamp(1.4rem, 5vw, 3.6rem) 5.2rem; gap: .7rem; transform: rotate(-.7deg); filter: drop-shadow(0 2px 2px rgba(10,38,60,.28)) drop-shadow(0 9px 12px rgba(10,38,60,.2)); }
+.xr-chapter:nth-of-type(even) .xr-top { transform: rotate(.6deg); }
+.xr-chapter .xr-top::before, .xr-chapter .xr-top::after { content: ''; position: absolute; inset: 0; z-index: -1; }
+.xr-chapter .xr-top::before { background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='f'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.35 .5' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .3 0 0 0 0 .24 0 0 0 0 .16 0 0 0 .2 0'/%3E%3C/filter%3E%3Crect width='200' height='200' filter='url(%23f)'/%3E%3C/svg%3E") #F7F8F8; clip-path: polygon(0 0, 100% 0, 100.0% calc(100% - 12.0px), 99.2% calc(100% - 12.7px), 98.4% calc(100% - 12.0px), 97.7% calc(100% - 13.9px), 96.9% calc(100% - 14.6px), 96.1% calc(100% - 15.5px), 95.3% calc(100% - 14.7px), 94.5% calc(100% - 13.8px), 93.8% calc(100% - 13.1px), 93.0% calc(100% - 12.8px), 92.2% calc(100% - 13.3px), 91.4% calc(100% - 13.2px), 90.6% calc(100% - 12.1px), 89.8% calc(100% - 11.4px), 89.1% calc(100% - 11.7px), 88.3% calc(100% - 12.6px), 87.5% calc(100% - 13.7px), 86.7% calc(100% - 14.0px), 85.9% calc(100% - 15.6px), 85.2% calc(100% - 15.7px), 84.4% calc(100% - 14.9px), 83.6% calc(100% - 15.5px), 82.8% calc(100% - 15.7px), 82.0% calc(100% - 17.9px), 81.2% calc(100% - 18.7px), 80.5% calc(100% - 20.9px), 79.7% calc(100% - 22.3px), 78.9% calc(100% - 22.9px), 78.1% calc(100% - 24.8px), 77.3% calc(100% - 26.0px), 76.6% calc(100% - 26.1px), 75.8% calc(100% - 26.8px), 75.0% calc(100% - 27.5px), 74.2% calc(100% - 26.4px), 73.4% calc(100% - 26.8px), 72.7% calc(100% - 27.6px), 71.9% calc(100% - 27.0px), 71.1% calc(100% - 27.3px), 70.3% calc(100% - 28.9px), 69.5% calc(100% - 29.8px), 68.8% calc(100% - 30.9px), 68.0% calc(100% - 31.4px), 67.2% calc(100% - 31.9px), 66.4% calc(100% - 32.1px), 65.6% calc(100% - 31.3px), 64.8% calc(100% - 32.1px), 64.1% calc(100% - 32.6px), 63.3% calc(100% - 33.3px), 62.5% calc(100% - 34.9px), 61.7% calc(100% - 34.1px), 60.9% calc(100% - 33.6px), 60.2% calc(100% - 33.5px), 59.4% calc(100% - 33.3px), 58.6% calc(100% - 33.6px), 57.8% calc(100% - 32.4px), 57.0% calc(100% - 30.8px), 56.2% calc(100% - 30.6px), 55.5% calc(100% - 29.2px), 54.7% calc(100% - 28.8px), 53.9% calc(100% - 30.1px), 53.1% calc(100% - 29.7px), 52.3% calc(100% - 30.7px), 51.6% calc(100% - 31.2px), 50.8% calc(100% - 31.0px), 50.0% calc(100% - 32.0px), 49.2% calc(100% - 32.3px), 48.4% calc(100% - 34.0px), 47.7% calc(100% - 35.0px), 46.9% calc(100% - 37.0px), 46.1% calc(100% - 36.7px), 45.3% calc(100% - 37.0px), 44.5% calc(100% - 37.9px), 43.8% calc(100% - 39.4px), 43.0% calc(100% - 38.8px), 42.2% calc(100% - 38.0px), 41.4% calc(100% - 39.0px), 40.6% calc(100% - 38.6px), 39.8% calc(100% - 38.4px), 39.1% calc(100% - 38.8px), 38.3% calc(100% - 40.5px), 37.5% calc(100% - 40.8px), 36.7% calc(100% - 41.4px), 35.9% calc(100% - 41.7px), 35.2% calc(100% - 42.2px), 34.4% calc(100% - 43.3px), 33.6% calc(100% - 42.4px), 32.8% calc(100% - 42.8px), 32.0% calc(100% - 43.8px), 31.2% calc(100% - 43.4px), 30.5% calc(100% - 43.7px), 29.7% calc(100% - 45.4px), 28.9% calc(100% - 46.0px), 28.1% calc(100% - 45.4px), 27.3% calc(100% - 46.1px), 26.6% calc(100% - 45.8px), 25.8% calc(100% - 45.2px), 25.0% calc(100% - 43.8px), 24.2% calc(100% - 44.0px), 23.4% calc(100% - 45.4px), 22.7% calc(100% - 46.2px), 21.9% calc(100% - 46.1px), 21.1% calc(100% - 47.7px), 20.3% calc(100% - 49.3px), 19.5% calc(100% - 49.6px), 18.8% calc(100% - 50.3px), 18.0% calc(100% - 49.3px), 17.2% calc(100% - 48.9px), 16.4% calc(100% - 49.7px), 15.6% calc(100% - 49.0px), 14.8% calc(100% - 50.3px), 14.1% calc(100% - 50.1px), 13.3% calc(100% - 50.6px), 12.5% calc(100% - 50.3px), 11.7% calc(100% - 49.0px), 10.9% calc(100% - 48.7px), 10.2% calc(100% - 48.5px), 9.4% calc(100% - 46.9px), 8.6% calc(100% - 47.3px), 7.8% calc(100% - 48.6px), 7.0% calc(100% - 47.5px), 6.2% calc(100% - 47.9px), 5.5% calc(100% - 46.7px), 4.7% calc(100% - 47.0px), 3.9% calc(100% - 47.3px), 3.1% calc(100% - 47.3px), 2.3% calc(100% - 47.2px), 1.6% calc(100% - 47.6px), 0.8% calc(100% - 47.3px), 0.0% calc(100% - 46.0px)); }
+.xr-chapter .xr-top::after { background: linear-gradient(#FCFDFE, #F0F3F3); clip-path: polygon(0 0, 100% 0, 100.0% calc(100% - 20.1px), 99.2% calc(100% - 21.3px), 98.4% calc(100% - 20.4px), 97.7% calc(100% - 22.3px), 96.9% calc(100% - 22.6px), 96.1% calc(100% - 24.3px), 95.3% calc(100% - 22.0px), 94.5% calc(100% - 20.7px), 93.8% calc(100% - 19.6px), 93.0% calc(100% - 17.9px), 92.2% calc(100% - 18.4px), 91.4% calc(100% - 18.4px), 90.6% calc(100% - 17.5px), 89.8% calc(100% - 16.9px), 89.1% calc(100% - 18.5px), 88.3% calc(100% - 18.7px), 87.5% calc(100% - 20.2px), 86.7% calc(100% - 19.6px), 85.9% calc(100% - 22.2px), 85.2% calc(100% - 23.1px), 84.4% calc(100% - 21.4px), 83.6% calc(100% - 21.8px), 82.8% calc(100% - 22.8px), 82.0% calc(100% - 24.3px), 81.2% calc(100% - 24.9px), 80.5% calc(100% - 28.6px), 79.7% calc(100% - 29.6px), 78.9% calc(100% - 32.6px), 78.1% calc(100% - 33.8px), 77.3% calc(100% - 35.7px), 76.6% calc(100% - 37.2px), 75.8% calc(100% - 38.2px), 75.0% calc(100% - 38.3px), 74.2% calc(100% - 36.3px), 73.4% calc(100% - 37.9px), 72.7% calc(100% - 37.0px), 71.9% calc(100% - 36.8px), 71.1% calc(100% - 36.9px), 70.3% calc(100% - 37.8px), 69.5% calc(100% - 38.8px), 68.8% calc(100% - 38.8px), 68.0% calc(100% - 39.7px), 67.2% calc(100% - 40.3px), 66.4% calc(100% - 40.7px), 65.6% calc(100% - 38.4px), 64.8% calc(100% - 39.8px), 64.1% calc(100% - 40.7px), 63.3% calc(100% - 41.4px), 62.5% calc(100% - 42.4px), 61.7% calc(100% - 42.2px), 60.9% calc(100% - 42.7px), 60.2% calc(100% - 42.4px), 59.4% calc(100% - 41.6px), 58.6% calc(100% - 41.3px), 57.8% calc(100% - 41.8px), 57.0% calc(100% - 39.4px), 56.2% calc(100% - 37.8px), 55.5% calc(100% - 36.0px), 54.7% calc(100% - 36.6px), 53.9% calc(100% - 37.5px), 53.1% calc(100% - 36.0px), 52.3% calc(100% - 38.8px), 51.6% calc(100% - 38.5px), 50.8% calc(100% - 37.5px), 50.0% calc(100% - 39.4px), 49.2% calc(100% - 39.6px), 48.4% calc(100% - 41.9px), 47.7% calc(100% - 43.1px), 46.9% calc(100% - 44.7px), 46.1% calc(100% - 44.1px), 45.3% calc(100% - 44.3px), 44.5% calc(100% - 44.3px), 43.8% calc(100% - 46.1px), 43.0% calc(100% - 46.7px), 42.2% calc(100% - 44.9px), 41.4% calc(100% - 45.7px), 40.6% calc(100% - 45.7px), 39.8% calc(100% - 45.6px), 39.1% calc(100% - 45.3px), 38.3% calc(100% - 46.3px), 37.5% calc(100% - 45.6px), 36.7% calc(100% - 47.5px), 35.9% calc(100% - 48.8px), 35.2% calc(100% - 49.3px), 34.4% calc(100% - 50.9px), 33.6% calc(100% - 49.7px), 32.8% calc(100% - 50.5px), 32.0% calc(100% - 51.6px), 31.2% calc(100% - 52.2px), 30.5% calc(100% - 52.2px), 29.7% calc(100% - 55.2px), 28.9% calc(100% - 54.5px), 28.1% calc(100% - 54.7px), 27.3% calc(100% - 54.5px), 26.6% calc(100% - 54.5px), 25.8% calc(100% - 52.5px), 25.0% calc(100% - 51.3px), 24.2% calc(100% - 51.6px), 23.4% calc(100% - 55.1px), 22.7% calc(100% - 55.1px), 21.9% calc(100% - 55.4px), 21.1% calc(100% - 56.5px), 20.3% calc(100% - 59.4px), 19.5% calc(100% - 60.1px), 18.8% calc(100% - 60.0px), 18.0% calc(100% - 59.3px), 17.2% calc(100% - 57.8px), 16.4% calc(100% - 58.6px), 15.6% calc(100% - 57.6px), 14.8% calc(100% - 58.0px), 14.1% calc(100% - 57.4px), 13.3% calc(100% - 58.1px), 12.5% calc(100% - 57.3px), 11.7% calc(100% - 56.3px), 10.9% calc(100% - 56.5px), 10.2% calc(100% - 56.2px), 9.4% calc(100% - 56.0px), 8.6% calc(100% - 55.0px), 7.8% calc(100% - 55.3px), 7.0% calc(100% - 54.7px), 6.2% calc(100% - 55.6px), 5.5% calc(100% - 54.2px), 4.7% calc(100% - 55.1px), 3.9% calc(100% - 56.1px), 3.1% calc(100% - 56.3px), 2.3% calc(100% - 55.5px), 1.6% calc(100% - 56.7px), 0.8% calc(100% - 55.5px), 0.0% calc(100% - 53.7px)); }
+.xr-chapter:nth-of-type(even) .xr-top::before, .xr-chapter:nth-of-type(even) .xr-top::after { transform: scaleX(-1); }
+.xr-chapter .xr-caps::before { content: ''; position: absolute; left: calc(50% - 115px); top: -27px; width: 230px; height: 54px; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='f'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.04 .6' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .3 0 0 0 0 .24 0 0 0 0 .16 0 0 0 .3 0'/%3E%3C/filter%3E%3Crect width='200' height='200' filter='url(%23f)'/%3E%3C/svg%3E"), linear-gradient(#A3B2BC 50%, #C8D5D7 50%); clip-path: polygon(1.4% 0%, 0.6% 8%, 1.2% 17%, 0.6% 25%, 1.7% 33%, 1.1% 42%, 0.3% 50%, 0.5% 58%, 0.8% 67%, 1.6% 75%, 0.4% 83%, 1.6% 92%, 1.4% 100%, 98.0% 100%, 99.3% 92%, 98.0% 83%, 98.1% 75%, 99.1% 67%, 98.3% 58%, 99.7% 50%, 98.9% 42%, 98.5% 33%, 99.6% 25%, 97.9% 17%, 99.4% 8%, 97.9% 0%); transform: rotate(.8deg); }
+.xr-chapter:nth-of-type(even) .xr-caps::before { transform: rotate(-1.6deg); }
+
+/* Role cards */
+.xr-card { scroll-margin-top: 110px; display: flow-root; }
+.xr-card + .xr-card { margin-top: clamp(4rem, 8vw, 6rem); }
+.xr-date { font: 400 1.08rem/1.5 var(--serif); font-variant-caps: small-caps; letter-spacing: .04em; color: var(--ink-soft); }
+.xr-title { margin-bottom: 1.2rem; }
+.xr-card h3 { margin-bottom: .2rem; }
+
+/* Story and reflection on the left, notes and areas on the right */
+.xr-body { display: grid; grid-template-columns: minmax(0, 64fr) minmax(0, 36fr); gap: 1.5rem clamp(1.5rem, 4vw, 3rem); margin-top: 1.2rem; align-items: start; }
+.xr-story { font-size: 1.04rem; line-height: 1.75; }
+.xr-reflect p { font: italic 400 1.08rem/1.65 var(--serif); }
+.xr-notes { display: grid; gap: .8rem; padding-top: .2rem; }
+.xr-notes li { position: relative; padding-left: 1.05rem; font: 400 1rem/1.55 var(--serif); scroll-margin-top: 140px; }
+.xr-notes li:target { color: var(--red); }
+.xr-areas p { color: var(--ink-soft); line-height: 1.6; }
+.xr-notes sup { position: absolute; left: 0; top: .6rem; }
+.xr sup { font: 600 .74rem/0 var(--serif); color: var(--red); vertical-align: .45em; }
+.xr sup a { text-decoration: none; padding: .5em .25em; margin-inline: -.15em; }
+.xr sup a:hover { text-decoration: underline; }
+
+/* Pictures: instant prints with a handwritten line.
+   Empty slots stay hidden and the rest share the space. */
+.xr-print { background: #F7F8F8; padding: 16px 16px 22px; transform: rotate(var(--tilt, -1deg)); box-shadow: 0 2px 4px rgba(10,38,60,.2), 0 16px 30px rgba(10,38,60,.26); }
+.xr-print img { display: block; width: 100%; object-fit: cover; }
+.xr-print figcaption { font: italic 400 clamp(1rem, 1.5vw, 1.15rem)/1.4 var(--serif); color: var(--ink); text-align: center; text-wrap: balance; padding: 1rem .5rem .2rem; }
+.xr-print:not(:has(figcaption)) { padding-bottom: 64px; }
+/* Hangs from a pin and swings (js/swing.js) */
+.xr-me { --tilt: 2deg; position: relative; transform-origin: 50% 8px; }
+.xr-me::before { content: ''; position: absolute; z-index: 1; left: calc(50% - 9px); top: -1px; width: 18px; height: 18px; border-radius: 50%; background: radial-gradient(circle at 35% 30%, #5ED5E5, var(--red) 45%, #0F555F); box-shadow: 2px 5px 5px rgba(10,38,60,.4); }
+.xr-pics { display: flex; align-items: flex-start; gap: 1.6rem; }
+.xr-pics:not(:has(.xr-print:not([hidden]))) { display: none; }
+.xr-pics .xr-print { flex: 1 1 0; min-width: 0; }
+.xr-pics img { height: clamp(230px, 27vw, 330px); }
+.xr-pics .xr-print:nth-child(2) { --tilt: 1.8deg; }
+.xr-pics .xr-print:nth-child(3) { --tilt: -1.6deg; }
+.xr-pair .xr-print:first-child { --tilt: .7deg; }
+.xr-banner .xr-print { --tilt: -.8deg; }
+.xr-strip .xr-print { --tilt: 2.4deg; }
+.xr-banner img { height: auto; aspect-ratio: 16 / 6; }
+.xr-pair, .xr-banner { margin: 1rem 0 2.8rem; }
+.xr-strip { margin: 1.6rem 0 2rem; }
+.xr-strip .xr-print:first-child { flex-grow: 2; }
+.xr-pair:has(.xr-print:not([hidden])):not(:has(.xr-print:not([hidden]) ~ .xr-print:not([hidden]))) img { height: auto; aspect-ratio: 16 / 6; }
+
+/* Afterword */
+.xr-after p { text-wrap: pretty; }
+.xr-after { max-width: 46rem; margin-inline: auto; text-align: center; }
+.xr-lead { font-size: 1.1rem; line-height: 1.75; }
+.xr .xr-after .xr-lead { margin: 1.1rem 0 .8rem; }
+.xr-links { display: flex; flex-wrap: wrap; justify-content: center; gap: .3rem 2.2rem; }
+
+@media (min-width: 821px) {
+  /* A strip with one photo sits beside the text instead of stretching */
+  .xr-strip:has(.xr-print:not([hidden])):not(:has(.xr-print:not([hidden]) ~ .xr-print:not([hidden]))) { float: right; width: 40%; margin: .6rem .8rem 1.5rem clamp(2rem, 5vw, 3.5rem); }
+  .xr-strip:has(.xr-print:not([hidden])):not(:has(.xr-print:not([hidden]) ~ .xr-print:not([hidden]))) img { height: 440px; }
+  .xr-strip:has(.xr-print:not([hidden])):not(:has(.xr-print:not([hidden]) ~ .xr-print:not([hidden]))) ~ .xr-body { display: block; }
+  .xr-strip:has(.xr-print:not([hidden])):not(:has(.xr-print:not([hidden]) ~ .xr-print:not([hidden]))) ~ .xr-body > * + * { margin-top: 1.5rem; }
+}
+@media (max-width: 820px) {
+  .xr-hero { flex-direction: column; align-items: stretch; }
+  .xr-hero > div, .xr-hero figure { flex: none; }
+  .xr-hero figure { width: 86%; max-width: 430px; margin: .5rem auto 1rem; }
+  .xr-body { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 600px) {
+  .xr-chapter .xr-top { padding: 2.8rem 1.4rem 4.6rem; }
+  .xr-chapter .xr-caps::before { left: calc(50% - 75px); top: -21px; width: 150px; height: 42px; }
+  .about-page .xr-contents a { grid-template-columns: auto minmax(1rem, 1fr) auto; gap: 0 .6rem; padding-block: .6rem; }
+  .xr-cn { grid-column: 1 / -1; }
+  .xr-pics { flex-wrap: wrap; }
+  .xr-print { padding: 11px 11px 16px; }
+  .xr-print:not(:has(figcaption)) { padding-bottom: 40px; }
+  .xr-pics .xr-print { flex: 1 1 100%; }
+  .xr-pics img { height: 215px; }
+  .xr-banner img { height: auto; }
+  .xr-strip .xr-print:first-child img { height: 300px; }
+  .xr-strip .xr-print:not(:first-child) { flex: 1 1 40%; }
+  .xr-strip .xr-print:not(:first-child) img { height: 130px; }
+}

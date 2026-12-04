@@ -4,13 +4,15 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Projects — Goch Thiong Garang Akot</title>
-  <meta name="description" content="Projects by Goch Thiong Garang Akot — Mwalimu AI, SSSALU, consulting and programme work." />
+  <meta name="description" content="Selected education, consulting, policy and research projects by Goch Thiong Garang Akot." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,600&family=Inter:wght@400;500;600;700&family=Homemade+Apple&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/css/main.css" />
+  <link rel="stylesheet" href="/css/about.css" />
+  <link rel="stylesheet" href="/css/pages.css" />
 </head>
-<body>
+<body class="about-page">
 
   <div class="topbar" aria-hidden="true"><div class="container topbar-inner">
     <a href="https://www.linkedin.com/in/goch-thiong/" target="_blank" rel="noopener noreferrer" class="topbar-link" aria-label="LinkedIn"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg> LinkedIn</a>
@@ -27,11 +29,17 @@
         <ul class="nav-list" id="nav-list">
           <li><a href="/"              class="nav-link">Home</a></li>
           <li><a href="/about/"         class="nav-link">About</a></li>
-          <li><a href="/experience/"    class="nav-link">Experience</a></li>
+          <li class="nav-dd">
+            <button type="button" class="nav-link nav-dd-btn" aria-expanded="false" aria-controls="nav-dd-exp">Experience<svg class="nav-dd-caret" width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 3.5 5 6.5 8 3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+            <ul class="nav-dd-menu" id="nav-dd-exp">
+              <li><a href="/experience/"   class="nav-dd-link">Experience</a></li>
+              <li><a href="/achievements/" class="nav-dd-link">Achievements &amp; Certifications</a></li>
+              <li><a href="/cv/"           class="nav-dd-link">CV</a></li>
+            </ul>
+          </li>
           <li><a href="/impact/"        class="nav-link">Impact</a></li>
           <li><a href="/projects/"      class="nav-link">Projects</a></li>
-          <li><a href="/achievements/"  class="nav-link">Achievements</a></li>
-          <li><a href="/contact/"       class="nav-link">Contact</a></li>
+          <li><a href="/contact/"       class="nav-link">Let’s Talk</a></li>
         </ul>
       </nav>
       <div class="hdr-right">
@@ -45,181 +53,111 @@
 
   <main>
 
-    <div class="page-hero-banner">
-      <div class="container">
-        <span class="section-label">Projects</span>
-        <h1>Selected work</h1>
-        <p>From consulting and programme delivery to designing an AI tool for teachers.</p>
+    <header class="pg-head container">
+      <p class="pg-label">Projects</p>
+      <h1>Selected Work</h1>
+      <p class="pg-intro">Problems I chose to work on, and what I learned solving them.</p>
+    </header>
+    <div class="container">
+      <div class="pj-filter" role="group" aria-label="Filter projects by type">
+        <button type="button" data-filter="All" aria-pressed="true">All</button>
+        <button type="button" data-filter="Education" aria-pressed="false">Education</button>
+        <button type="button" data-filter="Consulting" aria-pressed="false">Consulting</button>
+      </div>
+      <p class="sr-only" id="pj-status" role="status"></p>
+
+      <!-- Each card shows a drawing until its image exists at the path given, then shows the image. -->
+      <div id="pj-list">
+        <article class="pj sheet pj--sealed" id="mwalimu-ai" data-type="Education">
+          <div class="scene scene--poster">
+            <div class="sc-print"><img src="/images/projects/mwalimu-ai.jpg" alt="Sector Challenge 2026 winners poster from AL for Education and Teach For All: Position 2, Team Mwalimu AI, with Goch Thiong Garang Akot, Jean Martin Niyibizi, Nnabakka Maria Gonzaga and Fridaous Laleye" width="800" height="800" /></div>
+          </div>
+          <div class="pj-body">
+            <span class="tag">Education</span>
+            <h2>Mwalimu AI</h2>
+            <p class="pj-sum">An AI learning assistant idea for African classrooms.</p>
+            <h3>The challenge</h3><p>Many learners lack enough teacher support outside class.</p>
+            <h3>My role</h3><p>Worked with my team to shape the concept, the user need, and the pitch.</p>
+            <h3>The outcome</h3><p>Second Runners Up, Sector Challenge 2026 (AI for Education).</p>
+            <ul class="pj-skills" aria-label="Skills"><li>Product thinking</li><li>Pitching</li><li>Teamwork</li><li>EdTech</li></ul>
+            <a class="go" href="/projects/mwalimu-ai/">Open the Mwalimu AI project <svg viewBox="0 0 58 24" aria-hidden="true"><path d="M2 14C12 6 22 19 33 12c7-4 13-2 21-1M45 4c3 3 6 5 10 7-4 2-7 5-9 9"/></svg></a>
+          </div>
+          <svg class="seal pj-seal" viewBox="0 0 160 160" role="img" aria-label="2nd Runners Up"><defs><path id="ring1" d="M80 133a53 53 0 1 1 .1 0"/><radialGradient id="wax1" cx=".36" cy=".3" r=".8"><stop offset="0" stop-color="#1DA1B3"/><stop offset="1" stop-color="#14717D"/></radialGradient></defs><path d="M156.0 80.0L150.7 86.2L154.8 93.2L148.6 98.4L151.4 106.0L144.3 110.0L145.8 118.0L138.2 120.7L138.2 128.9L130.2 130.2L128.9 138.2L120.7 138.2L118.0 145.8L110.0 144.3L106.0 151.4L98.4 148.6L93.2 154.8L86.2 150.7L80.0 156.0L73.8 150.7L66.8 154.8L61.6 148.6L54.0 151.4L50.0 144.3L42.0 145.8L39.3 138.2L31.1 138.2L29.8 130.2L21.8 128.9L21.8 120.7L14.2 118.0L15.7 110.0L8.6 106.0L11.4 98.4L5.2 93.2L9.3 86.2L4.0 80.0L9.3 73.8L5.2 66.8L11.4 61.6L8.6 54.0L15.7 50.0L14.2 42.0L21.8 39.3L21.8 31.1L29.8 29.8L31.1 21.8L39.3 21.8L42.0 14.2L50.0 15.7L54.0 8.6L61.6 11.4L66.8 5.2L73.8 9.3L80.0 4.0L86.2 9.3L93.2 5.2L98.4 11.4L106.0 8.6L110.0 15.7L118.0 14.2L120.7 21.8L128.9 21.8L130.2 29.8L138.2 31.1L138.2 39.3L145.8 42.0L144.3 50.0L151.4 54.0L148.6 61.6L154.8 66.8L150.7 73.8Z" fill="url(#wax1)" stroke="#115C65" stroke-linejoin="round"/><circle cx="80" cy="80" r="67" fill="none" stroke="#E8EEEF" stroke-opacity=".75"/><circle cx="80.700" cy="81" r="46" fill="#071B2B" stroke="#0F555E" stroke-width="2"/><circle cx="80" cy="80" r="46" fill="none" stroke="#E8EEEF" stroke-opacity=".75"/><text font-size="10" fill="#EFF5F6"><textPath href="#ring1" textLength="326" lengthAdjust="spacing">SECTOR CHALLENGE 2026 • AI FOR EDUCATION •</textPath></text><g fill="#EFF5F6" text-anchor="middle"><text x="80" y="76" font-size="22">2nd</text><text x="80" y="91" font-size="11.500">Runners</text><text x="80" y="104" font-size="11.500">Up</text></g></svg>
+        </article>
+        <article class="pj sheet" id="bel-bridge" data-type="Education">
+          <div class="scene scene--photo">
+            <div class="sc-print"><img src="/images/projects/bel-bridge.jpg" alt="A group discussion at a classroom table, with a large countdown timer projected on the wall behind" width="1280" height="960" /></div>
+          </div>
+          <div class="pj-body">
+            <span class="tag">Education</span>
+            <h2>BEL BRIDGE</h2>
+            <p class="pj-sum">A learning engagement and continuity toolkit I designed as a Teaching Assistant at ALU.</p>
+            <h3>The challenge</h3><p>Some concepts were hard to grasp, students who missed classes could fall behind, and there was room for more real world application.</p>
+            <h3>My role</h3><p>Author and designer, drawing on my teaching logbook, supervisor feedback and BEL team discussions.</p>
+            <h3>The outcome</h3><p>Four classroom activities, a re-entry pathway for students who miss class, and three masterclass designs. Ready to use as a design resource, not yet piloted.</p>
+            <ul class="pj-skills" aria-label="Skills"><li>Learning design</li><li>Facilitation</li><li>Systems thinking</li><li>Research</li></ul>
+            <a class="go" href="/projects/bel-bridge/">Open the BEL BRIDGE project <svg viewBox="0 0 58 24" aria-hidden="true"><path d="M2 14C12 6 22 19 33 12c7-4 13-2 21-1M45 4c3 3 6 5 10 7-4 2-7 5-9 9"/></svg></a>
+          </div>
+        </article>
+        <article class="pj sheet" id="hub-and-spoke" data-type="Consulting">
+          <div class="scene scene--tag">
+            <div class="sc-swing"><svg class="sc-string" viewBox="0 0 60 90" aria-hidden="true"><path d="M30 0C25 28 20 52 28 84M30 0c6 28 10 54 4 84"/></svg><div class="sc-tag"><img src="/images/projects/hub-and-spoke.jpg" alt="The Sneaker Shack, Sneaker Laundry logo" width="447" height="447" /></div></div>
+          </div>
+          <div class="pj-body">
+            <span class="tag">Consulting</span>
+            <h2>Regional Hub and Spoke Model</h2>
+            <p class="pj-sum">A growth strategy for a South African sneaker repair business (diiVe internship).</p>
+            <h3>The challenge</h3><p>Long repair turnaround times were limiting growth.</p>
+            <h3>My role</h3><p>Client Manager. Led stakeholder interviews, value maps and client communication.</p>
+            <h3>The outcome</h3><p>Delivered a regional hub and spoke model, research documents, stakeholder testing sheets, and a client presentation.</p>
+            <ul class="pj-skills" aria-label="Skills"><li>Consulting</li><li>Stakeholder interviews</li><li>Value mapping</li><li>Presentations</li></ul>
+            <a class="go" href="/projects/hub-and-spoke/">Open the Hub and Spoke project <svg viewBox="0 0 58 24" aria-hidden="true"><path d="M2 14C12 6 22 19 33 12c7-4 13-2 21-1M45 4c3 3 6 5 10 7-4 2-7 5-9 9"/></svg></a>
+          </div>
+          
+        </article>
       </div>
     </div>
 
-    <section class="section bg-white" aria-label="Projects">
-      <div class="container">
+    <div class="pg-close container">
+      <p>Have a problem worth solving? Let’s talk.</p>
+      <a class="go" href="/contact/">Contact me <svg viewBox="0 0 58 24" aria-hidden="true"><path d="M2 14C12 6 22 19 33 12c7-4 13-2 21-1M45 4c3 3 6 5 10 7-4 2-7 5-9 9"/></svg></a>
+    </div>
 
-        <!-- FEATURED: MWALIMU AI -->
-        <article id="mwalimu-ai" class="proj-featured">
-          <div class="proj-featured__head">
-            <span class="proj-featured__badge">🥉 2nd Runners Up — Sector Challenge 2026</span>
-            <h2 class="proj-featured__title">Mwalimu AI</h2>
-            <p class="proj-featured__subtitle">Fighting learning poverty, one engaging activity at a time</p>
-            <p class="proj-featured__meta">AL for Education Cohort 1 Challenge · Team 8 · June 2026 &nbsp;·&nbsp; Team: Fridaous Laleye, Goch Thiong Garang Akot, Nnabakka Maria Gonzaga, Jean Martin Niyibizi</p>
-          </div>
-
-          <div class="proj-featured__body">
-
-            <!-- Project visual banner -->
-            <div class="mwalimu-banner" aria-label="Mwalimu AI — offline AI for teachers in low-resource classrooms">
-              <div class="mwalimu-banner__inner">
-                <div class="mwalimu-banner__icon" aria-hidden="true">
-                  <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
-                </div>
-                <div class="mwalimu-banner__text">
-                  <p class="mwalimu-banner__label">Mwalimu AI</p>
-                  <p class="mwalimu-banner__tagline">Offline · Curriculum-aligned · Built for 180 learners and a stick of chalk</p>
-                </div>
-                <div class="mwalimu-banner__stats" aria-hidden="true">
-                  <div class="mwalimu-banner__stat"><span class="mwalimu-banner__stat-num">~90%</span><span class="mwalimu-banner__stat-lbl">less planning time</span></div>
-                  <div class="mwalimu-banner__stat"><span class="mwalimu-banner__stat-num">10 min</span><span class="mwalimu-banner__stat-lbl">to generate a lesson</span></div>
-                  <div class="mwalimu-banner__stat"><span class="mwalimu-banner__stat-num">🥉</span><span class="mwalimu-banner__stat-lbl">Sector Challenge 2026</span></div>
-                </div>
-              </div>
-            </div>
-
-            <h3 style="color:var(--navy); margin-bottom:var(--s2);">The challenge</h3>
-
-            <div class="stat-grid" style="margin-bottom:var(--s3);">
-              <div class="stat-card--light stat-card"><span class="stat-card__num">87%</span><span class="stat-card__label">learning poverty rate in Sub-Saharan Africa (World Bank / UNICEF, 2025)</span></div>
-              <div class="stat-card--light stat-card"><span class="stat-card__num">83%</span><span class="stat-card__label">of Ugandan children are learning poor (World Bank / UNESCO, 2024)</span></div>
-              <div class="stat-card--light stat-card"><span class="stat-card__num">9 in 10</span><span class="stat-card__label">children cannot read a simple story by age 10 (UNICEF, 2025)</span></div>
-            </div>
-
-            <p>Across Sub-Saharan Africa, more children are going to school, but learning is not keeping pace. In Uganda, the 2024 Uwezo assessment found that reading proficiency among Primary 3 to Primary 7 learners fell from 30% to 20% between 2021 and 2024. To understand why, our team interviewed Teach For Uganda Fellows, teachers placed in some of the country's most under-resourced schools. They described a specific and overlooked burden: they receive a curriculum and learning objectives, but must find practical, low-cost activities for classes of 100 to 180 learners on their own. With unreliable internet, this search can take up to two hours every evening, and often ends with lessons where concepts are explained rather than experienced.</p>
-
-            <div class="pull-quote">
-              <p>"Every night I spend hours searching for activities. It sometimes feels like I'm planning to fail a class of over 100 learners." — Teach For Uganda Fellow</p>
-            </div>
-
-            <h3 style="color:var(--navy); margin-top:var(--s4); margin-bottom:var(--s2);">Our solution</h3>
-            <p>Mwalimu AI is an AI app that works offline and generates curriculum-aligned classroom activities for Teach For Uganda Fellows. A teacher enters the topic, learning objective, grade, class size, learners' age range and the materials available. In under 10 minutes the app suggests two practical, differentiated activities that need no internet and no materials the teacher does not have. It runs an open-source language model directly on the phone, preloaded with Uganda's national curriculum and Teach For Uganda's teaching frameworks, at zero licensing cost.</p>
-
-            <h3 style="color:var(--navy); margin-top:var(--s4); margin-bottom:var(--s2);">How it works</h3>
-            <div class="steps-row">
-              <div class="step"><div class="step__num">1</div><div class="step__text">Fill the guided builder: topic, objective, grade, class size, age range, materials available.</div></div>
-              <div class="step"><div class="step__num">2</div><div class="step__text">Generate instantly on the device — no internet required.</div></div>
-              <div class="step"><div class="step__num">3</div><div class="step__text">Teach, reflect and share the best activities with other Fellows through the app.</div></div>
-            </div>
-            <div class="chip-row">
-              <span class="chip">Works offline</span>
-              <span class="chip">Context smart</span>
-              <span class="chip">Peer sharing</span>
-              <span class="chip">Open source</span>
-            </div>
-
-            <h3 style="color:var(--navy); margin-top:var(--s4); margin-bottom:var(--s2);">A teacher's story</h3>
-            <p>Victor, a first-year Fellow, spent two hours every evening looking for ways to teach alphabet recognition to 180 Primary 3 learners. What he found needed projectors and worksheets he did not have. With Mwalimu AI he received two activities in ten minutes: Letter Drawing in the Yard, where learners trace letters in the soil with sticks, and a Letter Clap Circle, where groups chant and clap letter sounds. Both cost nothing, worked for 180 learners, and let children experience the lesson instead of only hearing it.</p>
-
-            <h3 style="color:var(--navy); margin-top:var(--s4); margin-bottom:var(--s2);">Expected impact</h3>
-            <div class="stat-grid" style="margin-bottom:var(--s3);">
-              <div class="stat-card"><span class="stat-card__num">~90%</span><span class="stat-card__label">less planning time — from about 2 hours to about 10 minutes</span></div>
-              <div class="stat-card"><span class="stat-card__num">40%+</span><span class="stat-card__label">projected gain in learner comprehension</span></div>
-              <div class="stat-card"><span class="stat-card__num">↑ Growing</span><span class="stat-card__label">value as every shared activity becomes a resource for all Fellows</span></div>
-            </div>
-
-            <h3 style="color:var(--navy); margin-top:var(--s4); margin-bottom:var(--s2);">Adoption and scale</h3>
-            <div class="steps-row">
-              <div class="step"><div class="step__num" style="background:var(--royal);color:#fff;">→</div><div class="step__text"><strong>Build</strong></div></div>
-              <div class="step"><div class="step__num" style="background:var(--royal);color:#fff;">→</div><div class="step__text"><strong>Test</strong> — two-week pilot with Fellows and school leaders</div></div>
-              <div class="step"><div class="step__num" style="background:var(--royal);color:#fff;">→</div><div class="step__text"><strong>Institute</strong> — 60-minute hands-on session for every incoming Fellow</div></div>
-              <div class="step"><div class="step__num" style="background:var(--royal);color:#fff;">→</div><div class="step__text"><strong>Partner</strong> — formal adoption with Teach For Uganda school leaders</div></div>
-              <div class="step"><div class="step__num" style="background:var(--royal);color:#fff;">→</div><div class="step__text"><strong>Scale</strong> — Ministry of Education engagement, national rollout, Teach For All network</div></div>
-            </div>
-
-            <h3 style="color:var(--navy); margin-top:var(--s4); margin-bottom:var(--s2);">What I learned</h3>
-            <p>Mwalimu AI brought my years in the classroom together with everything I have learned at ALU. The most important lesson was to start with the human: we interviewed teachers before we designed anything, and their exact pain shaped every feature. I learned that in African classrooms, context is the product. A tool that assumes Wi-Fi, projectors and small classes is designed to fail, while a tool that starts from 180 learners, chalk and sticks can genuinely help. I also learned that a good product is not enough on its own; the path to adoption must be designed as carefully as the product itself. Finally, the project changed how I think about technology. AI is not valuable because it is advanced, but because it can return time and confidence to the people doing the hardest work — in this case, teachers.</p>
-
-            <div style="margin-top:var(--s3);">
-              <a href="https://credsverse.com/credentials/e1bd5ea7-4583-491b-940c-13a017e9b8af" target="_blank" rel="noopener noreferrer" class="btn btn-primary">View award certificate →</a>
-            </div>
-
-          </div>
-        </article>
-
-        <!-- OTHER PROJECT CARDS -->
-        <span class="section-label" style="margin-top:var(--s4); display:block;">More projects</span>
-        <div style="display:grid; grid-template-columns:repeat(auto-fill, minmax(260px,1fr)); gap:1.25rem; margin-top:var(--s3);">
-
-          <div class="proj-card">
-            <div class="proj-card__img">
-              <img src="/images/sssalu.jpg" alt="SSSALU event at African Leadership University" loading="lazy" />
-            </div>
-            <div class="proj-card__body">
-              <span class="proj-card__label">Student leadership</span>
-              <h3 class="proj-card__title">SSSALU — South Sudanese Students' Association at ALU</h3>
-              <p class="proj-card__summary">Leading and representing South Sudanese students across ALU: community events, advocacy, cultural identity and a redesigned programme that brought members back.</p>
-              <a href="/experience/#sssalu" class="proj-card__link">Read more →</a>
-            </div>
-          </div>
-
-          <div class="proj-card">
-            <div class="proj-card__img">
-              <img src="/images/diive.jpg" alt="diiVe consulting internship" loading="lazy" />
-            </div>
-            <div class="proj-card__body">
-              <span class="proj-card__label">Consulting</span>
-              <h3 class="proj-card__title">diiVe — The Sneaker Shack strategy</h3>
-              <p class="proj-card__summary">Client manager on a consulting project for a South African sneaker repair business. Stakeholder interviews, value maps and a Regional Hub and Spoke Model to cut turnaround and grow revenue.</p>
-              <a href="/experience/#diive" class="proj-card__link">Read more →</a>
-            </div>
-          </div>
-
-          <div class="proj-card">
-            <div class="proj-card__img">
-              <img src="/images/ja-africa.jpg" alt="Junior Achievement Rwanda — SET4LYF programme" loading="lazy" />
-            </div>
-            <div class="proj-card__body">
-              <span class="proj-card__label">Programme delivery</span>
-              <h3 class="proj-card__title">Junior Achievement Rwanda — SET4LYF programme</h3>
-              <p class="proj-card__summary">Programme intern supporting teacher training, student ideathons, logistics, data collection and outcome reporting for the SET4LYF entrepreneurship programme.</p>
-              <a href="/experience/#junior-achievement" class="proj-card__link">Read more →</a>
-            </div>
-          </div>
-
-          <div class="proj-card">
-            <div class="proj-card__img proj-card__img--branded" style="background: linear-gradient(135deg, var(--navy) 0%, var(--royal-band) 100%);">
-              <div style="display:flex; flex-direction:column; align-items:center; justify-content:center; height:100%; gap:0.5rem; padding:1rem;">
-                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,0.9)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
-                <span style="color:rgba(255,255,255,0.9); font-size:0.78rem; font-weight:700; text-transform:uppercase; letter-spacing:0.1em;">YALDA</span>
-                <span style="color:rgba(255,255,255,0.65); font-size:0.72rem; text-align:center;">Pan-African Youth Alliance</span>
-              </div>
-            </div>
-            <div class="proj-card__body">
-              <span class="proj-card__label">Communications &amp; outreach</span>
-              <h3 class="proj-card__title">YALDA — communications and outreach</h3>
-              <p class="proj-card__summary">Weekly content research, social media management and 8 outreach programme designs that grew YALDA's online community by 60% and session turnout by 15%.</p>
-              <a href="/experience/#yalda" class="proj-card__link">Read more →</a>
-            </div>
-          </div>
-
-        </div>
-
-        <div class="sfn">
-          <a href="/impact/">← Impact</a>
-          <a href="/achievements/">Achievements →</a>
-        </div>
-
+    <div class="container">
+      <div class="sfn">
+        <a href="/impact/">← Impact</a>
+        <a href="/achievements/">Achievements →</a>
       </div>
-    </section>
+    </div>
 
   </main>
 
   <footer class="site-footer">
     <div class="footer-top"><div class="container footer-grid">
       <div class="footer-col footer-col-subscribe"><p class="footer-tagline">Entrepreneurial leadership student, consultant and community organizer — empowering communities across Africa and beyond.</p></div>
-      <div class="footer-col"><h3 class="footer-col-heading">Navigate</h3><ul class="footer-links"><li><a href="/">Home</a></li><li><a href="/about/">About</a></li><li><a href="/experience/">Experience</a></li><li><a href="/impact/">Impact</a></li><li><a href="/projects/">Projects</a></li><li><a href="/achievements/">Achievements</a></li><li><a href="/contact/">Contact</a></li></ul></div>
+      <div class="footer-col"><h3 class="footer-col-heading">Navigate</h3><ul class="footer-links"><li><a href="/">Home</a></li><li><a href="/about/">About</a></li><li><a href="/experience/">Experience</a></li><li><a href="/impact/">Impact</a></li><li><a href="/projects/">Projects</a></li><li><a href="/achievements/">Achievements &amp; Certifications</a></li><li><a href="/contact/">Contact</a></li></ul></div>
       <div class="footer-col"><h3 class="footer-col-heading">Connect</h3><ul class="footer-social"><li><a href="https://www.linkedin.com/in/goch-thiong/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li><li><a href="https://x.com/gochthiongul" target="_blank" rel="noopener noreferrer">X (Twitter)</a></li><li><a href="https://www.instagram.com/goc_genesis_/" target="_blank" rel="noopener noreferrer">Instagram</a></li><li><a href="https://www.facebook.com/share/19mvgE4nr9/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer">Facebook</a></li><li><a href="mailto:gochthiong5@gmail.com">Email</a></li></ul></div>
     </div></div>
     <div class="footer-bottom"><div class="container footer-bottom-inner"><p>&copy; 2026 Goch Thiong Garang Akot. Kigali, Rwanda.</p></div></div>
   </footer>
   <script src="/js/nav.js"></script>
+  <script>
+  (function () {
+    var buttons = document.querySelectorAll('.pj-filter button');
+    var cards = document.querySelectorAll('.pj');
+    buttons.forEach(function (b) {
+      b.addEventListener('click', function () {
+        var type = b.dataset.filter, shown = 0;
+        buttons.forEach(function (x) { x.setAttribute('aria-pressed', String(x === b)); });
+        cards.forEach(function (c) {
+          c.hidden = type !== 'All' && c.dataset.type !== type;
+          if (!c.hidden) shown++;
+        });
+        document.getElementById('pj-status').textContent = shown + (shown === 1 ? ' project shown' : ' projects shown');
+      });
+    });
+  }());
+  </script>
+  <script src="/js/prints.js"></script>
 </body>
 </html>
