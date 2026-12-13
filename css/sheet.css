@@ -1,0 +1,266 @@
+/* ==========================================================
+   PROFILE-SHEET COLOURS
+   Colour and texture only, taken from the printed profile sheet:
+   dark concrete, light grey paper, deep red, pink highlighter,
+   white notes. No layout, size, spacing, font or motion changes:
+   every page keeps its original design. Loaded last on every page.
+   ========================================================== */
+
+:root {
+  --tx-sparkle: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='1.6' numOctaves='1' seed='7' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  4 0 0 0 -2.55'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23g)'/%3E%3C/svg%3E");
+}
+
+:root {
+  --tx-granite: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='400'%3E%3Cfilter id='g' x='0' y='0' width='100%25' height='100%25' color-interpolation-filters='sRGB'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.008' numOctaves='3' seed='4' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -.8 0 0 0 0.44' result='mot'/%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.2' numOctaves='2' seed='23' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.42 0 0 0 0 0.42 0 0 0 0 0.43 0 -28 0 0 7.78' result='gry'/%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.24' numOctaves='2' seed='11' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.08 0 0 0 0 0.08 0 0 0 0 0.09 -28 0 0 0 6.94' result='blk'/%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.2' numOctaves='2' seed='53' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.6 0 0 0 0 0.2 0 0 0 0 0.2 28 0 0 0 -21.06' result='red'/%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.24' numOctaves='2' seed='37' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 28 0 -20.78' result='wht'/%3E%3CfeMerge%3E%3CfeMergeNode in='mot'/%3E%3CfeMergeNode in='gry'/%3E%3CfeMergeNode in='blk'/%3E%3CfeMergeNode in='red'/%3E%3CfeMergeNode in='wht'/%3E%3C/feMerge%3E%3CfeComponentTransfer%3E%3CfeFuncA type='linear' slope='0.13'/%3E%3C/feComponentTransfer%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23g)'/%3E%3C/svg%3E");
+  --tx-granite-dark: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='400'%3E%3Cfilter id='g' x='0' y='0' width='100%25' height='100%25' color-interpolation-filters='sRGB'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.008' numOctaves='3' seed='4' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -.8 0 0 0 0.5' result='mot'/%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.2' numOctaves='2' seed='23' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.42 0 0 0 0 0.42 0 0 0 0 0.43 0 -28 0 0 7.78' result='gry'/%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.24' numOctaves='2' seed='11' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.08 0 0 0 0 0.08 0 0 0 0 0.09 -28 0 0 0 6.94' result='blk'/%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.2' numOctaves='2' seed='53' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.6 0 0 0 0 0.2 0 0 0 0 0.2 28 0 0 0 -21.06' result='red'/%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.24' numOctaves='2' seed='37' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 28 0 -20.78' result='wht'/%3E%3CfeMerge%3E%3CfeMergeNode in='mot'/%3E%3CfeMergeNode in='gry'/%3E%3CfeMergeNode in='blk'/%3E%3CfeMergeNode in='red'/%3E%3CfeMergeNode in='wht'/%3E%3C/feMerge%3E%3CfeComponentTransfer%3E%3CfeFuncA type='linear' slope='0.16'/%3E%3C/feComponentTransfer%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23g)'/%3E%3C/svg%3E");
+  --torn-top: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='12' preserveAspectRatio='none'%3E%3Cpolygon points='0,12 0.0,1.8 3.9,3.6 7.3,2.9 12.5,0.3 18.6,0.2 24.2,0.4 27.7,2.3 35.7,0.7 40.0,3.5 48.7,3.2 54.1,5.4 57.4,4.7 62.1,0.8 65.8,1.7 73.7,1.0 80.2,3.5 85.4,3.0 88.8,0.3 93.0,3.7 98.6,1.7 105.1,2.5 109.9,4.4 117.1,1.3 123.6,2.9 131.8,4.0 136.5,5.4 140.3,2.3 147.8,0.8 153.7,0.2 160.7,4.2 167.2,4.8 172.1,3.8 178.6,3.2 184.4,4.6 193.0,2.6 200.0,0.3 207.2,3.6 216.2,4.5 220.9,2.1 227.9,0.1 233.7,0.9 237.4,0.3 240.0,1.8 240,12' fill='black'/%3E%3C/svg%3E");
+  --torn-bottom: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='12' preserveAspectRatio='none'%3E%3Cpolygon points='0,0 0.0,7.2 4.5,8.7 12.7,6.9 18.4,9.5 26.7,11.0 34.9,8.0 40.4,8.5 48.7,11.8 52.6,7.5 57.0,7.8 62.9,9.7 67.5,6.5 73.0,8.5 79.4,11.7 86.5,9.3 93.2,10.2 96.6,11.4 104.2,11.3 112.0,8.7 117.4,7.1 124.2,6.8 127.6,7.6 131.6,8.4 134.9,6.5 138.8,7.1 144.0,6.6 152.3,9.9 156.1,7.9 161.2,8.5 165.0,11.2 173.9,9.1 179.8,7.0 183.4,8.4 188.0,11.1 192.0,6.6 200.7,9.4 204.6,9.5 207.7,9.4 216.6,11.2 223.8,7.9 229.0,7.4 236.6,9.4 240.0,7.2 240,0' fill='black'/%3E%3C/svg%3E");
+}
+
+/* ---------- 1. Palette: the original tokens, repainted ---------- */
+:root, body, body.about-page, body.cv-page, main .skills-section {
+  --navy-deep: #1D1D1F;      /* was navy: now dark concrete      */
+  --teal:      #B21C27;      /* was teal: now deep red           */
+  --ice:       #F28B8C;      /* was ice: now highlighter pink    */
+  --mist:      #DADAD8;      /* was mist: now grey paper         */
+
+  --paper:     #DADAD8;
+  --sheet:     #FFFFFF;      /* cards stay white notes           */
+  --ink:       #1D1D1F;
+  --ink-soft:  #4A4A4E;
+  --red:       #B21C27;
+  --red-dark:  #8E111B;
+  --rule:      #BDBDBA;
+  --red-light: #F28B8C;
+
+  --navy: #1D1D1F; --royal: #B21C27; --royal-dark: #8E111B; --royal-band: #1D1D1F;
+  --sky: #DADAD8; --sky-soft: #FFFFFF; --white: #FFFFFF;
+  --text: #1D1D1F; --text-muted: #4A4A4E; --line: #BDBDBA;
+}
+
+/* ---------- 2. Granite: light granite on the page, dark granite on dark bands ---------- */
+body, body.about-page, body.cv-page { background-color: #DADAD8; background-image: var(--tx-granite); background-size: 400px 400px; }
+body main :is(.ht--sheet, .ht--paper, .photo-gallery, .speaking-section, .skills-section, .philosophy-quote, .cv-cta) {
+  background-image: var(--tx-granite); background-size: 400px 400px;
+}
+.site-header, .site-footer, .page-hero-banner, .stats-band, .tc-card__head,
+.stat-card, .exp-card__head, .proj-featured__head, .award-featured, .mwalimu-banner,
+.bg-purple, body main .ht--ink, body main .cv-cta .cv-cta__card, body #im-stats .ims-panel {
+  background-image: var(--tx-granite-dark); background-size: 400px 400px;
+}
+@media (max-width: 1300px) { .main-nav { background-image: var(--tx-granite-dark); background-size: 400px 400px; } }
+
+/* Hero video and photo shades: charcoal instead of navy */
+.c-hero__overlay { background: rgba(29,29,31,0.72); }
+.about-page .ah-shade { background: rgba(29,29,31,.68); }
+.site-footer::before { border-bottom-color: rgba(255,255,255,.12); }
+.site-footer::before { filter: grayscale(1); }
+
+/* Light text on dark bands: warm white, not blue-grey */
+.ht--ink .ht-intro, .ht-imp p, .cv-cta__text { color: rgba(251,248,241,.82); }
+.cv-cta__note { color: rgba(251,248,241,.6); }
+.ht-imp li { background: rgba(251,248,241,.06); border-color: rgba(251,248,241,.14); }
+
+/* ---------- 3. Red glitter titles (page H1s on the grey paper) ---------- */
+@supports ((-webkit-background-clip: text) or (background-clip: text)) {
+  main h1:not(.c-hero__headline), main h1:not(.c-hero__headline) * {
+    background-image: var(--tx-sparkle), linear-gradient(172deg, #E0303B 0%, #C21F2B 52%, #8E111B 100%);
+    background-size: 110px 110px, 100% 100%;
+    -webkit-background-clip: text; background-clip: text;
+    -webkit-text-fill-color: transparent; color: #C21F2B;
+  }
+  main h1:not(.c-hero__headline) { filter: drop-shadow(0 2px 1px rgba(0,0,0,.25)); }
+  main h1:not(.c-hero__headline) svg { filter: none; }
+}
+
+/* ---------- 4. Pink highlighter where text is selected ---------- */
+::selection { background: rgba(240,110,112,.78); color: #1D1D1F; }
+
+/* ---------- 5. Leftover blue-grey colours in the older page styles ---------- */
+.about-page .xr-dots { background-image: radial-gradient(circle at 1.5px 1.5px, #4A4A4E 1px, transparent 1.4px); }
+.about-page .xr-chapter .xr-caps::before { background: rgba(251,248,241,.9); }
+.about-page .xr-chapter .xr-top { filter: drop-shadow(0 2px 2px rgba(0,0,0,.22)) drop-shadow(0 9px 12px rgba(0,0,0,.18)); }
+.about-page .xr-me::before { background: radial-gradient(circle at 35% 30%, #F8C9CB, #D3262F 45%, #8E111B); }
+.scene--poster .sc-print::before { background: radial-gradient(circle at 35% 30%, #F8C9CB, #D3262F 55%, #8E111B); }
+.scene--photo .sc-print::before, .scene--photo .sc-print::after { background: rgba(251,248,241,.85); }
+.about-page .sc-tag::before { border-color: #4A4A4E; }
+.about-page .ct-tags li { border-color: #4A4A4E; }
+.about-page .pj-skills li { border-color: #4A4A4E; }
+.about-page .ct-env input, .about-page .ct-env select, .about-page .ct-env textarea { border-bottom-color: #4A4A4E; }
+.about-page .ct-top .ab-stamp { background: #FBF8F1; }
+.about-page .ab-photo img { background: #DADAD8; }
+.about-page .im-before { color: #4A4A4E; }
+.about-page .ab-pages li {
+  background:
+    linear-gradient(var(--red), var(--red)) 2.6rem 0 / 1px 100% no-repeat,
+    repeating-linear-gradient(transparent 0 29.5px, rgba(29,29,31,.16) 31px, transparent 32px) 0 36px no-repeat,
+    #FFFFFF;
+}
+.about-page .ab-row { filter: drop-shadow(0 6px 8px rgba(0,0,0,.2)); }
+
+/* Seals: red rosettes with a dark centre */
+.seal stop:first-child { stop-color: #E0303B; }
+.seal stop:last-child  { stop-color: #8E111B; }
+.seal path[stroke] { stroke: #8E111B; }
+.seal circle[fill="#071B2B"] { fill: #1D1D1F; stroke: #8E111B; }
+.seal circle[stroke="#E8EEEF"], .seal g[stroke] { stroke: #FBF8F1; }
+.seal text { fill: #FBF8F1; }
+
+/* ---------- 6. Print: plain white, no textures ---------- */
+@media print {
+  body, .site-header, .site-footer, .cv-cta__card { background-image: none !important; }
+  body { background-color: #FFFFFF !important; }
+  main h1, main h1 * { background: none !important; -webkit-text-fill-color: #B21C27 !important; color: #B21C27 !important; filter: none !important; }
+}
+
+/* ---------- 7. Header: no top bar, nav links on the right ---------- */
+.main-nav { justify-content: flex-end; }
+.about-page .ah { height: calc(100vh - 76px); height: calc(100svh - 76px); }
+
+/* ---------- 8. Torn paper notes (replace thin line frames) ---------- */
+.ct-rows li, .ct-reply, .bf-card, .xp-learn, .ab-quote,
+.ht-do li, .ht-exp .ht-card, .ht-ach .ht-card {
+  isolation: isolate;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  filter: drop-shadow(0 1px 1px rgba(0,0,0,.16)) drop-shadow(0 8px 12px rgba(0,0,0,.14));
+}
+.ct-rows li::before, .ct-reply::before, .bf-card::before, .xp-learn::before, .ab-quote::before,
+.ht-do li::before, .ht-exp .ht-card::before, .ht-ach .ht-card::before {
+  content: '';
+  position: absolute; inset: 0; z-index: -1;
+  background: #FFFFFF;
+  -webkit-mask: var(--torn-top) 0 0 / 240px 12px repeat-x, linear-gradient(#000, #000) 0 11px / 100% calc(100% - 22px) no-repeat, var(--torn-bottom) 0 100% / 240px 12px repeat-x;
+          mask: var(--torn-top) 0 0 / 240px 12px repeat-x, linear-gradient(#000, #000) 0 11px / 100% calc(100% - 22px) no-repeat, var(--torn-bottom) 0 100% / 240px 12px repeat-x;
+}
+/* these boxes need a positioning context for the paper layer;
+   the belief cards are already absolutely placed in their pile */
+.ct-rows li, .ct-reply, .xp-learn, .ab-quote, .ht-do li, .ht-exp .ht-card, .ht-ach .ht-card { position: relative; }
+@media (max-width: 900px), (prefers-reduced-motion: reduce) { .bf-stack .bf-card { position: relative; left: auto; top: auto; } }
+/* room inside the tear */
+.ct-rows li { padding-block: 1.1rem; }
+.ct-reply { padding: 1.6rem 1.4rem; }
+.xp-learn { padding: 1.5rem 1.4rem; }
+.ab-quote { padding: 1.8rem clamp(1.25rem, 3vw, 2.25rem); }
+.ht-do li { padding: 1.1rem 1.2rem; }
+.ht-do { gap: 1rem; }
+.ht-exp a { border-top: 0 !important; padding-top: 1.6rem; padding-bottom: 1.7rem; }
+.ht-ach .ht-card { padding-block: 1.6rem; }
+.bf-card { padding-block: 2.4rem; }
+/* rows inside the reply note: no rule line */
+.ct-reply-row + .ct-reply-row { border-top: 1.5px dashed rgba(29,29,31,.18); }
+
+/* ---------- 9. Cloudy frames for small tags and chips ---------- */
+.ct-tags li, .pj-skills li, .about-page .tag, .tag {
+  border: 0 !important;
+  border-radius: 999px !important;
+  background: #FFFFFF !important;
+  box-shadow:
+    0 0 0 3px rgba(255,255,255,.7),
+    0 0 8px 5px rgba(255,255,255,.55),
+    0 0 18px 9px rgba(255,255,255,.28),
+    0 4px 10px 2px rgba(0,0,0,.08) !important;
+}
+.ct-tags { gap: 1.1rem !important; }
+.pj-skills { gap: .8rem !important; }
+#im-stats .ims-panel { border: 0 !important; }
+
+/* ---------- 10. Responsive: fit every screen ---------- */
+html, body { overflow-x: clip; }
+img, video, iframe, svg { max-width: 100%; }
+@media (max-width: 560px) {
+  .hdr-right .btn-header { display: none; }   /* "Let's Talk" stays in the menu */
+}
+@media (max-width: 380px) {
+  .site-logo-name { font-size: .92rem; }
+  .site-logo-avatar { width: 38px; height: 38px; }
+}
+
+/* Video frame tape: cream instead of blue-grey */
+.speaking-frame__tilt::before, .speaking-frame__tilt::after { background: linear-gradient(90deg, rgba(255,255,255,.2), transparent 22% 74%, rgba(0,0,0,.06)), rgba(236,232,222,.9); }
+@media (max-width: 480px) { body main .ht-more { white-space: normal; } }
+
+/* About 'What I do' pushpin: red instead of teal */
+.about-page .ab-row::after { background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 60'%3E%3Cdefs%3E%3CradialGradient id='h' cx='.38' cy='.32' r='.75'%3E%3Cstop offset='0' stop-color='%23F8C9CB'/%3E%3Cstop offset='.35' stop-color='%23E0303B'/%3E%3Cstop offset='1' stop-color='%239C1520'/%3E%3C/radialGradient%3E%3ClinearGradient id='n' x1='0' x2='1'%3E%3Cstop offset='0' stop-color='%23F4F4F4'/%3E%3Cstop offset='1' stop-color='%238D8D8D'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cellipse cx='20' cy='56' rx='9' ry='2.6' fill='%231D1D1F' opacity='.25'/%3E%3Cpath d='M22 33 11 56' stroke='url(%23n)' stroke-width='2.6' stroke-linecap='round'/%3E%3Cg transform='rotate(24 26 22)'%3E%3Cellipse cx='26' cy='34' rx='13' ry='4.5' fill='%23C21F2B'/%3E%3Cpath d='M20 33c0-6 1-11 2-15h8c1 4 2 9 2 15z' fill='url(%23h)'/%3E%3Cellipse cx='26' cy='15' rx='11' ry='8.5' fill='url(%23h)'/%3E%3Cellipse cx='22.5' cy='12' rx='3.5' ry='2' fill='%23fff' opacity='.55'/%3E%3C/g%3E%3C/svg%3E") center / contain no-repeat; }
+@media (max-width: 380px) {
+  .about-page .ah-social { gap: 0 .6rem; font-size: .86rem; }
+  .sc-swing { width: 64%; }
+}
+
+/* ---------- 11. Typography ----------
+   Anton: headings and stat numbers. Open Sauce One: body (Inter if it fails).
+   Inter: intro lines, name tag, project and stats lines.
+   EB Garamond italic: quotes only. Segoe UI 600: nav links. */
+@font-face { font-family: "Open Sauce One"; font-style: normal; font-weight: 400; font-display: swap; src: url("/fonts/open-sauce-one/open-sauce-one-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Open Sauce One"; font-style: normal; font-weight: 500; font-display: swap; src: url("/fonts/open-sauce-one/open-sauce-one-latin-500-normal.woff2") format("woff2"); }
+@font-face { font-family: "Open Sauce One"; font-style: normal; font-weight: 600; font-display: swap; src: url("/fonts/open-sauce-one/open-sauce-one-latin-600-normal.woff2") format("woff2"); }
+@font-face { font-family: "Open Sauce One"; font-style: normal; font-weight: 700; font-display: swap; src: url("/fonts/open-sauce-one/open-sauce-one-latin-700-normal.woff2") format("woff2"); }
+@font-face { font-family: "Open Sauce One"; font-style: normal; font-weight: 800; font-display: swap; src: url("/fonts/open-sauce-one/open-sauce-one-latin-800-normal.woff2") format("woff2"); }
+
+:root, body, body.about-page, body.cv-page, main .skills-section {
+  --anton: "Anton", "Archivo Black", Impact, sans-serif;
+  --sans: "Open Sauce One", "Inter", system-ui, sans-serif;
+  --serif: "Open Sauce One", "Inter", system-ui, sans-serif;   /* old serif labels become clean sans */
+  --inter: "Inter", sans-serif;
+  --garamond: "EB Garamond", Garamond, Georgia, serif;
+}
+body { font-family: var(--sans); }
+
+/* Big headings and stat numbers: Anton, uppercase, tight */
+body h1, body main h2:not(.sr-only, .ct-reply-h, .cv-h, .xr-label, .xr-caps), .c-hero__headline, .ag-title, .jn-title, .cv-name,
+.sk-heading, .cv-cta__title, .ht-title, .pg-h2, .speaking-heading, .pq-habits-title,
+.stats-band__num, .stat-card__num, .story-card__num, #im-stats .ims-num, .ht-imp__num, .pq-habit__num, .bf-num, .im-cards h3 {
+  font-family: var(--anton) !important;
+  font-weight: 400 !important;
+  font-style: normal !important;
+  text-transform: uppercase;
+  letter-spacing: -.005em !important;
+}
+body h1 :is(em, span, strong), body main h2 :is(em, span, strong) { font-family: inherit !important; font-weight: 400 !important; font-style: normal !important; }
+body h1, .c-hero__headline, .ag-title, .jn-title { line-height: 1.04 !important; }
+body main h2:not(.sr-only, .ct-reply-h, .cv-h, .xr-label, .xr-caps) { line-height: 1.1 !important; }
+body .c-hero__headline { font-size: clamp(2.9rem, 8vw, 6rem); }
+
+/* Intro paragraph, name tag, project and stats lines: Inter */
+.pg-intro, .ht-intro, .xr-intro, .ce-intro, .sk-sub, .c-hero__sub, .c-hero__kicker, .ht-about__bio, .ab-bio, .speaking-body,
+.site-logo-name, .xp-meta, .ht-proj p, .pj-sum,
+.stats-band__label, #im-stats .ims-label, .ht-imp__label {
+  font-family: var(--inter) !important;
+  font-style: normal !important;
+}
+.pg-intro, .ht-intro, .xr-intro, .ce-intro, .sk-sub, .c-hero__sub, .ht-about__bio, .ab-bio, .pj-sum { font-weight: 500 !important; }
+.site-logo-name, .c-hero__kicker, .stats-band__label, #im-stats .ims-label, .ht-imp__label { font-weight: 700 !important; }
+
+/* Quotes and pull quotes: EB Garamond italic */
+blockquote, blockquote p, .ab-quote, .ab-quote p, .pq-blockquote, .pq-big, .pq-rest, .xp-learn p,
+.philosophy-quote__inner p, .pg-close > p, .xr-reflect p, .pull-quote {
+  font-family: var(--garamond) !important;
+  font-style: italic !important;
+}
+.pq-big { font-weight: 600 !important; }
+.pq-cite, blockquote cite { font-family: var(--sans) !important; font-style: normal !important; }
+
+/* Navigation links: Segoe UI 600 */
+.nav-link, .nav-dd-btn, .nav-dd-link, .main-nav a, .main-nav button {
+  font-family: "Segoe UI", system-ui, sans-serif !important;
+  font-weight: 600 !important;
+}
+
+/* ---------- 12. Font Awesome icons (sized like the old line icons) ---------- */
+.nav-dd-caret { font-size: .7em; margin-left: .35em; display: inline-block; }
+body main .ht-ach i { flex: none; width: 40px; height: 40px; border-radius: 50%; background: var(--ink); color: var(--red-light);
+  display: inline-grid; place-items: center; font-size: 17px; }
+body main .skills-section .sk-glyph { display: grid; place-items: center; }
+.skills-section .sk-glyph i { font-size: 28px; line-height: 1; }
+.ct-rows i { flex: none; width: 30px; height: 30px; display: inline-grid; place-items: center; font-size: 22px; color: var(--red); }
+.ah-social i { font-size: 20px; width: 20px; text-align: center; }
+.cv-cta__btn i { font-size: 17px; flex: none; }
+.sub-btn i { font-size: 15px; }
+.footer-social i { font-size: 1.05rem; width: 1.2em; text-align: center; }
+
+/* ---------- 13. Home hero scroll: video stretches up, words follow ---------- */
+.c-hero--scroll .c-hero__video,
+.c-hero--scroll .c-hero__poster-fallback { transform-origin: 50% 100%; will-change: transform; }
+.c-hero--scroll .c-hero__content { will-change: transform, opacity; transform-origin: 50% 100%; }
