@@ -24,7 +24,7 @@
     for (var i = 0; i < media.length; i++) {
       media[i].style.transform = 'translate3d(0,' + (-p * 12) + '%,0) scale(' + s + ')';
     }
-    if (overlay) overlay.style.backgroundColor = 'rgba(29,29,31,' + (0.72 + p * 0.2).toFixed(3) + ')';
+    if (overlay) overlay.style.backgroundColor = 'rgba(29,29,31,' + (p * 0.35).toFixed(3) + ')';
 
     /* words: follow the video up with a soft lag */
     text += (p - text) * 0.14;
